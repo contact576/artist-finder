@@ -947,23 +947,31 @@
     },
     "aditya-gadhvi": {
       "aliases": [],
-      "contamination_note": null,
-      "contamination_status": "unchecked",
+      "contamination_note": "The full artist name identifies the performer. Keyword Planner estimates include interest in recorded material and news.",
+      "contamination_status": "reviewed",
       "curated": true,
       "entity_type": "artist",
       "first_seen": "2026-08-21",
       "identity_evidence": {
-        "kind": "public_identity_review",
-        "note": "Official biography identifies Aditya Gadhvi as a Gujarati folk singer, songwriter and composer.",
-        "reviewed_at": "2026-08-21",
-        "url": "https://adityagadhvi.in/about-us/"
+        "kind": "booking_research",
+        "note": "Two completed headline shows and an existing verified artist identity.",
+        "reviewed_at": "2026-12-02",
+        "url": "https://in.eventfaqs.com/2026/04/28/aditya-gadhvis-two-day-live-performance-presented-by-tribevibe-entertainment-concludes-in-mumbai/"
       },
+      "identity_evidence_history": [
+        {
+          "kind": "public_identity_review",
+          "note": "Official biography identifies Aditya Gadhvi as a Gujarati folk singer, songwriter and composer.",
+          "reviewed_at": "2026-08-21",
+          "url": "https://adityagadhvi.in/about-us/"
+        }
+      ],
       "keyword_review_state": "approved",
       "languages": [
         "Gujarati",
         "Hindi"
       ],
-      "last_reviewed": "2026-08-21",
+      "last_reviewed": "2026-12-02",
       "measurement_keyword": "Aditya Gadhvi",
       "merged_into": null,
       "name": "Aditya Gadhvi",
@@ -975,7 +983,17 @@
         "Gujarat",
         "India"
       ],
+      "research_history": [
+        {
+          "manifest_id": "booking-research-2026-12-02-monthly-rotation-1",
+          "previous_keyword": "Aditya Gadhvi",
+          "previous_status": "verified",
+          "reviewed_at": "2026-12-02"
+        }
+      ],
       "research_state": "public_identity_review",
+      "search_quality_keyword": "Aditya Gadhvi",
+      "search_quality_state": "clean",
       "slug": "aditya-gadhvi",
       "source": "public_web_roster_review",
       "status": "verified",
@@ -4084,34 +4102,50 @@
     },
     "arjn": {
       "aliases": [],
-      "contamination_note": "Ticketing identity and generic-name risk require review.",
-      "contamination_status": "unchecked",
+      "contamination_note": "The short bare query can be confused with Arjun variants. The Malayalam rapper qualifier is narrower and requires a fresh market-specific measurement.",
+      "contamination_status": "reviewed",
       "curated": true,
-      "entity_type": "unknown",
+      "entity_type": "artist",
       "first_seen": "2026-09-08",
       "identity_evidence": {
-        "kind": "ticketing_directory_candidate",
-        "note": "Named in BookMyShow evidence for Ocha Music Festival 2025 — Day 1. Added from the 2026-09-08 India ticketing directory as a review candidate; the source does not prove ticket sales or North American demand.",
-        "reviewed_at": "2026-09-08",
-        "url": "https://in.bookmyshow.com/events/ocha-music-festival-volume-iii-2025/ET00468649"
+        "kind": "booking_research",
+        "note": "Label credits and press identify ARJN as Arjun Sunil. The Kochi recap credits the joint ARJN and KDS performance.",
+        "reviewed_at": "2026-12-02",
+        "url": "https://radioandmusic.com/entertainment/ocha-keralas-biggest-hip-hop-festival-successfully-wraps-its-3rd-edition/"
       },
-      "keyword_review_state": "pending",
+      "identity_evidence_history": [
+        {
+          "kind": "ticketing_directory_candidate",
+          "note": "Named in BookMyShow evidence for Ocha Music Festival 2025 — Day 1. Added from the 2026-09-08 India ticketing directory as a review candidate; the source does not prove ticket sales or North American demand.",
+          "reviewed_at": "2026-09-08",
+          "url": "https://in.bookmyshow.com/events/ocha-music-festival-volume-iii-2025/ET00468649"
+        }
+      ],
+      "keyword_review_state": "approved",
       "keyword_variants": [],
-      "last_reviewed": "2026-09-08",
-      "measurement_keyword": "Arjn",
+      "last_reviewed": "2026-12-02",
+      "measurement_keyword": "ARJN Malayalam rapper",
       "merged_into": null,
-      "name": "Arjn",
+      "name": "ARJN",
       "niche_tags": [
         "hip_hop_rap"
       ],
       "primary_genre": "hip_hop_rap",
-      "research_state": "directory_candidate",
-      "search_quality_keyword": null,
+      "research_history": [
+        {
+          "manifest_id": "booking-research-2026-12-02-monthly-rotation-1",
+          "previous_keyword": "Arjn",
+          "previous_status": "candidate",
+          "reviewed_at": "2026-12-02"
+        }
+      ],
+      "research_state": "public_identity_review",
+      "search_quality_keyword": "ARJN Malayalam rapper",
       "search_quality_note": "Search query quality has not been reviewed.",
-      "search_quality_state": "unchecked",
+      "search_quality_state": "qualified",
       "slug": "arjn",
       "source": "ticketing_directory_2026-09-08",
-      "status": "candidate",
+      "status": "verified",
       "verified_at": null
     },
     "arju": {
@@ -13385,34 +13419,50 @@
     },
     "gabri": {
       "aliases": [],
-      "contamination_note": "Ticketing identity and generic-name risk require review.",
-      "contamination_status": "unchecked",
+      "contamination_note": "The bare name also refers to other performers and unrelated names. Use the narrower Malayalam rapper query and wait for fresh measurements.",
+      "contamination_status": "reviewed",
       "curated": true,
-      "entity_type": "unknown",
+      "entity_type": "artist",
       "first_seen": "2026-09-08",
       "identity_evidence": {
-        "kind": "ticketing_directory_candidate",
-        "note": "Named in BookMyShow evidence for Ocha Music Festival 2025 — Day 1. Added from the 2026-09-08 India ticketing directory as a review candidate; the source does not prove ticket sales or North American demand.",
-        "reviewed_at": "2026-09-08",
-        "url": "https://in.bookmyshow.com/events/ocha-music-festival-volume-iii-2025/ET00468649"
+        "kind": "booking_research",
+        "note": "BookMyShow identifies the independent Kerala rapper by repertoire. The OCHA recap names Gabri among the first-day performers.",
+        "reviewed_at": "2026-12-02",
+        "url": "https://radioandmusic.com/entertainment/ocha-keralas-biggest-hip-hop-festival-successfully-wraps-its-3rd-edition/"
       },
-      "keyword_review_state": "pending",
+      "identity_evidence_history": [
+        {
+          "kind": "ticketing_directory_candidate",
+          "note": "Named in BookMyShow evidence for Ocha Music Festival 2025 — Day 1. Added from the 2026-09-08 India ticketing directory as a review candidate; the source does not prove ticket sales or North American demand.",
+          "reviewed_at": "2026-09-08",
+          "url": "https://in.bookmyshow.com/events/ocha-music-festival-volume-iii-2025/ET00468649"
+        }
+      ],
+      "keyword_review_state": "approved",
       "keyword_variants": [],
-      "last_reviewed": "2026-09-08",
-      "measurement_keyword": "Gabri",
+      "last_reviewed": "2026-12-02",
+      "measurement_keyword": "Gabri Malayalam rapper",
       "merged_into": null,
       "name": "Gabri",
       "niche_tags": [
         "hip_hop_rap"
       ],
       "primary_genre": "hip_hop_rap",
-      "research_state": "directory_candidate",
-      "search_quality_keyword": null,
+      "research_history": [
+        {
+          "manifest_id": "booking-research-2026-12-02-monthly-rotation-1",
+          "previous_keyword": "Gabri",
+          "previous_status": "candidate",
+          "reviewed_at": "2026-12-02"
+        }
+      ],
+      "research_state": "public_identity_review",
+      "search_quality_keyword": "Gabri Malayalam rapper",
       "search_quality_note": "Search query quality has not been reviewed.",
-      "search_quality_state": "unchecked",
+      "search_quality_state": "qualified",
       "slug": "gabri",
       "source": "ticketing_directory_2026-09-08",
-      "status": "candidate",
+      "status": "verified",
       "verified_at": null
     },
     "gajendra-pratap-singh": {
@@ -15356,15 +15406,24 @@
       "niche_tags": [
         "gujarati_folk_dayro"
       ],
+      "operator_prior_status": "candidate",
       "primary_genre": "gujarati_folk_dayro",
       "regions": [
         "Gujarat",
         "India"
       ],
+      "research_history": [
+        {
+          "manifest_id": "booking-research-2026-12-02-monthly-rotation-1",
+          "previous_keyword": "Hemu Gadhvi",
+          "previous_status": "candidate",
+          "reviewed_at": "2026-12-02"
+        }
+      ],
       "research_state": "directory_candidate",
       "slug": "hemu-gadhvi",
       "source": "researched_directory_candidate",
-      "status": "candidate",
+      "status": "inactive",
       "subcategory": "gujarati folk dayro",
       "verified_at": null
     },
@@ -21007,14 +21066,23 @@
       "niche_tags": [
         "indian_classical"
       ],
+      "operator_prior_status": "candidate",
       "primary_genre": "indian_classical",
       "regions": [
         "India"
       ],
+      "research_history": [
+        {
+          "manifest_id": "booking-research-2026-12-02-monthly-rotation-1",
+          "previous_keyword": "M S Subbulakshmi",
+          "previous_status": "candidate",
+          "reviewed_at": "2026-12-02"
+        }
+      ],
       "research_state": "directory_candidate",
       "slug": "m-s-subbulakshmi",
       "source": "researched_directory_candidate",
-      "status": "candidate",
+      "status": "inactive",
       "subcategory": "indian classical",
       "verified_at": null
     },
@@ -22147,22 +22215,30 @@
     },
     "mannat-noor": {
       "aliases": [],
-      "contamination_note": null,
-      "contamination_status": "unchecked",
+      "contamination_note": "The full artist name identifies the performer. Search can reflect recorded music and other media.",
+      "contamination_status": "reviewed",
       "curated": true,
       "entity_type": "artist",
       "first_seen": "2026-08-21",
       "identity_evidence": {
-        "kind": "directory_or_festival_candidate",
-        "note": "Canonical live-arts candidate from a category-level official festival/directory source. Not an individual identity verification.",
-        "reviewed_at": "2026-08-21",
-        "url": "https://eemaindia.com/pdf/final-eema-artiste-deck-july-2025.pdf"
+        "kind": "booking_research",
+        "note": "Both reports name the Punjabi singer as a performer. The campus recap specifies 5 November.",
+        "reviewed_at": "2026-12-02",
+        "url": "https://www.tribuneindia.com/news/jalandhar/ninja-regales-3500-students-staff-at-jashan-e-diwali-2-0/amp/"
       },
-      "keyword_review_state": "pending",
+      "identity_evidence_history": [
+        {
+          "kind": "directory_or_festival_candidate",
+          "note": "Canonical live-arts candidate from a category-level official festival/directory source. Not an individual identity verification.",
+          "reviewed_at": "2026-08-21",
+          "url": "https://eemaindia.com/pdf/final-eema-artiste-deck-july-2025.pdf"
+        }
+      ],
+      "keyword_review_state": "approved",
       "languages": [
         "Various"
       ],
-      "last_reviewed": "2026-08-21",
+      "last_reviewed": "2026-12-02",
       "measurement_keyword": "Mannat Noor",
       "merged_into": null,
       "name": "Mannat Noor",
@@ -22174,10 +22250,20 @@
         "Punjab",
         "India"
       ],
-      "research_state": "directory_candidate",
+      "research_history": [
+        {
+          "manifest_id": "booking-research-2026-12-02-monthly-rotation-1",
+          "previous_keyword": "Mannat Noor",
+          "previous_status": "candidate",
+          "reviewed_at": "2026-12-02"
+        }
+      ],
+      "research_state": "public_identity_review",
+      "search_quality_keyword": "Mannat Noor",
+      "search_quality_state": "clean",
       "slug": "mannat-noor",
       "source": "researched_directory_candidate",
-      "status": "candidate",
+      "status": "verified",
       "subcategory": "punjabi music",
       "verified_at": null
     },
@@ -22841,34 +22927,50 @@
     },
     "mhr": {
       "aliases": [],
-      "contamination_note": "Ticketing identity and generic-name risk require review.",
-      "contamination_status": "unchecked",
+      "contamination_note": "The bare three-letter acronym has unrelated uses. The qualified Malayalam rapper query requires a fresh measurement.",
+      "contamination_status": "reviewed",
       "curated": true,
-      "entity_type": "unknown",
+      "entity_type": "artist",
       "first_seen": "2026-09-08",
       "identity_evidence": {
-        "kind": "ticketing_directory_candidate",
-        "note": "Named in BookMyShow evidence for Ocha Music Festival 2025 — Day 1. Added from the 2026-09-08 India ticketing directory as a review candidate; the source does not prove ticket sales or North American demand.",
-        "reviewed_at": "2026-09-08",
-        "url": "https://in.bookmyshow.com/events/ocha-music-festival-volume-iii-2025/ET00468649"
+        "kind": "booking_research",
+        "note": "Universal Music credits M.H.R. as a vocalist and the OCHA recap identifies MHR as a first-day performer.",
+        "reviewed_at": "2026-12-02",
+        "url": "https://radioandmusic.com/entertainment/ocha-keralas-biggest-hip-hop-festival-successfully-wraps-its-3rd-edition/"
       },
-      "keyword_review_state": "pending",
+      "identity_evidence_history": [
+        {
+          "kind": "ticketing_directory_candidate",
+          "note": "Named in BookMyShow evidence for Ocha Music Festival 2025 — Day 1. Added from the 2026-09-08 India ticketing directory as a review candidate; the source does not prove ticket sales or North American demand.",
+          "reviewed_at": "2026-09-08",
+          "url": "https://in.bookmyshow.com/events/ocha-music-festival-volume-iii-2025/ET00468649"
+        }
+      ],
+      "keyword_review_state": "approved",
       "keyword_variants": [],
-      "last_reviewed": "2026-09-08",
-      "measurement_keyword": "MHR",
+      "last_reviewed": "2026-12-02",
+      "measurement_keyword": "MHR Malayalam rapper",
       "merged_into": null,
       "name": "MHR",
       "niche_tags": [
         "hip_hop_rap"
       ],
       "primary_genre": "hip_hop_rap",
-      "research_state": "directory_candidate",
-      "search_quality_keyword": null,
+      "research_history": [
+        {
+          "manifest_id": "booking-research-2026-12-02-monthly-rotation-1",
+          "previous_keyword": "MHR",
+          "previous_status": "candidate",
+          "reviewed_at": "2026-12-02"
+        }
+      ],
+      "research_state": "public_identity_review",
+      "search_quality_keyword": "MHR Malayalam rapper",
       "search_quality_note": "Search query quality has not been reviewed.",
-      "search_quality_state": "unchecked",
+      "search_quality_state": "qualified",
       "slug": "mhr",
       "source": "ticketing_directory_2026-09-08",
-      "status": "candidate",
+      "status": "verified",
       "verified_at": null
     },
     "mics-music-marathon": {
@@ -34426,22 +34528,30 @@
     },
     "sharry-mann": {
       "aliases": [],
-      "contamination_note": null,
-      "contamination_status": "unchecked",
+      "contamination_note": "The full stage name identifies the performer. Search can reflect recorded music and comeback coverage.",
+      "contamination_status": "reviewed",
       "curated": true,
       "entity_type": "artist",
       "first_seen": "2026-08-21",
       "identity_evidence": {
-        "kind": "directory_or_festival_candidate",
-        "note": "Canonical live-arts candidate from a category-level official festival/directory source. Not an individual identity verification.",
-        "reviewed_at": "2026-08-21",
-        "url": "https://eemaindia.com/pdf/final-eema-artiste-deck-july-2025.pdf"
+        "kind": "booking_research",
+        "note": "The Tribune reports the Punjabi singer opening his tour on the Saturday before its 30 November publication. The dated guide agrees.",
+        "reviewed_at": "2026-12-02",
+        "url": "https://www.tribuneindia.com/news/entertainment/sharry-mann-kicks-off-that-era-tour-2026-with-a-grand-chandigarh-concert-draws-10000-fans/amp"
       },
-      "keyword_review_state": "pending",
+      "identity_evidence_history": [
+        {
+          "kind": "directory_or_festival_candidate",
+          "note": "Canonical live-arts candidate from a category-level official festival/directory source. Not an individual identity verification.",
+          "reviewed_at": "2026-08-21",
+          "url": "https://eemaindia.com/pdf/final-eema-artiste-deck-july-2025.pdf"
+        }
+      ],
+      "keyword_review_state": "approved",
       "languages": [
         "Various"
       ],
-      "last_reviewed": "2026-08-21",
+      "last_reviewed": "2026-12-02",
       "measurement_keyword": "Sharry Mann",
       "merged_into": null,
       "name": "Sharry Mann",
@@ -34453,10 +34563,20 @@
         "Punjab",
         "India"
       ],
-      "research_state": "directory_candidate",
+      "research_history": [
+        {
+          "manifest_id": "booking-research-2026-12-02-monthly-rotation-1",
+          "previous_keyword": "Sharry Mann",
+          "previous_status": "candidate",
+          "reviewed_at": "2026-12-02"
+        }
+      ],
+      "research_state": "public_identity_review",
+      "search_quality_keyword": "Sharry Mann",
+      "search_quality_state": "clean",
       "slug": "sharry-mann",
       "source": "researched_directory_candidate",
-      "status": "candidate",
+      "status": "verified",
       "subcategory": "punjabi music",
       "verified_at": null
     },
@@ -39183,22 +39303,30 @@
     },
     "taba-chake": {
       "aliases": [],
-      "contamination_note": null,
-      "contamination_status": "unchecked",
+      "contamination_note": "The full artist name identifies the performer. Keyword Planner estimates include interest in recorded material and news.",
+      "contamination_status": "reviewed",
       "curated": true,
       "entity_type": "artist",
       "first_seen": "2026-08-21",
       "identity_evidence": {
-        "kind": "directory_or_festival_candidate",
-        "note": "Canonical live-arts candidate from a category-level official festival/directory source. Not an individual identity verification.",
-        "reviewed_at": "2026-08-21",
-        "url": "https://nh7.in/"
+        "kind": "booking_research",
+        "note": "The published Udaipur schedule and completed-show reporting identify the same Arunachal indie-folk artist.",
+        "reviewed_at": "2026-12-02",
+        "url": "https://thetimesofudaipur.com/vedanta-udaipur-world-music-festival-2026-continues-its-cultural-celebration-with-a-global-line-up-on-day-2/"
       },
-      "keyword_review_state": "pending",
+      "identity_evidence_history": [
+        {
+          "kind": "directory_or_festival_candidate",
+          "note": "Canonical live-arts candidate from a category-level official festival/directory source. Not an individual identity verification.",
+          "reviewed_at": "2026-08-21",
+          "url": "https://nh7.in/"
+        }
+      ],
+      "keyword_review_state": "approved",
       "languages": [
         "Various"
       ],
-      "last_reviewed": "2026-08-21",
+      "last_reviewed": "2026-12-02",
       "measurement_keyword": "Taba Chake",
       "merged_into": null,
       "name": "Taba Chake",
@@ -39209,10 +39337,20 @@
       "regions": [
         "India"
       ],
-      "research_state": "directory_candidate",
+      "research_history": [
+        {
+          "manifest_id": "booking-research-2026-12-02-monthly-rotation-1",
+          "previous_keyword": "Taba Chake",
+          "previous_status": "candidate",
+          "reviewed_at": "2026-12-02"
+        }
+      ],
+      "research_state": "public_identity_review",
+      "search_quality_keyword": "Taba Chake",
+      "search_quality_state": "clean",
       "slug": "taba-chake",
       "source": "researched_directory_candidate",
-      "status": "candidate",
+      "status": "verified",
       "subcategory": "independent music",
       "verified_at": null
     },
@@ -42014,22 +42152,30 @@
           "previous_category": "storytelling_poetry"
         }
       ],
-      "contamination_note": null,
-      "contamination_status": "unchecked",
+      "contamination_note": "The query identifies the comedian and can include interest in his writing, lyrics and film work.",
+      "contamination_status": "reviewed",
       "curated": true,
       "entity_type": "artist",
       "first_seen": "2026-08-21",
       "identity_evidence": {
-        "kind": "directory_or_festival_candidate",
-        "note": "Canonical live-arts candidate from a category-level official festival/directory source. Not an individual identity verification.",
-        "reviewed_at": "2026-08-21",
-        "url": "https://eemaindia.com/pdf/final-eema-artiste-deck-july-2025.pdf"
+        "kind": "booking_research",
+        "note": "The host venue names Varun Grover, his solo comedy special and the completed 24 January set.",
+        "reviewed_at": "2026-12-02",
+        "url": "https://www.pcpa.co.in/blogs/news/jan-rewinds-a-month-of-laughter-at-pcpa"
       },
-      "keyword_review_state": "pending",
+      "identity_evidence_history": [
+        {
+          "kind": "directory_or_festival_candidate",
+          "note": "Canonical live-arts candidate from a category-level official festival/directory source. Not an individual identity verification.",
+          "reviewed_at": "2026-08-21",
+          "url": "https://eemaindia.com/pdf/final-eema-artiste-deck-july-2025.pdf"
+        }
+      ],
+      "keyword_review_state": "approved",
       "languages": [
         "Various"
       ],
-      "last_reviewed": "2026-09-09",
+      "last_reviewed": "2026-12-02",
       "measurement_keyword": "Varun Grover",
       "merged_into": null,
       "name": "Varun Grover",
@@ -42040,10 +42186,20 @@
       "regions": [
         "India"
       ],
-      "research_state": "directory_candidate",
+      "research_history": [
+        {
+          "manifest_id": "booking-research-2026-12-02-monthly-rotation-1",
+          "previous_keyword": "Varun Grover",
+          "previous_status": "candidate",
+          "reviewed_at": "2026-12-02"
+        }
+      ],
+      "research_state": "public_identity_review",
+      "search_quality_keyword": "Varun Grover",
+      "search_quality_state": "clean",
       "slug": "varun-grover",
       "source": "researched_directory_candidate",
-      "status": "candidate",
+      "status": "verified",
       "subcategory": "storytelling poetry",
       "verified_at": null
     },
@@ -44332,22 +44488,30 @@
     },
     "zakir-khan": {
       "aliases": [],
-      "contamination_note": "Distinct artist query reviewed for identity; search interest includes music/news and is not a ticket-demand measure.",
+      "contamination_note": "The existing comedian qualifier identifies the performer. Searches can reflect filmed specials and news.",
       "contamination_status": "reviewed",
       "curated": true,
       "entity_type": "artist",
       "first_seen": "2026-08-21",
       "identity_evidence": {
         "kind": "booking_research",
-        "note": "Named performing artist in dated event coverage.",
-        "reviewed_at": "2026-09-08",
-        "url": "https://www.linkedin.com/posts/divya-bhatiapr_last-weekend-delhi-laughed-coughed-and-activity-7391300683548811265-VFV8"
+        "note": "The 7 November firsthand account documents the previous Sunday show, 2 November. The dated listing matches its venue and weekend.",
+        "reviewed_at": "2026-12-02",
+        "url": "https://indianexpress.com/article/opinion/columns/thank-you-zakir-the-stadium-became-an-intimate-space-10350367/"
       },
+      "identity_evidence_history": [
+        {
+          "kind": "booking_research",
+          "note": "Named performing artist in dated event coverage.",
+          "reviewed_at": "2026-09-08",
+          "url": "https://www.linkedin.com/posts/divya-bhatiapr_last-weekend-delhi-laughed-coughed-and-activity-7391300683548811265-VFV8"
+        }
+      ],
       "keyword_review_state": "approved",
       "languages": [
         "Various"
       ],
-      "last_reviewed": "2026-09-08",
+      "last_reviewed": "2026-12-02",
       "measurement_keyword": "Zakir Khan comedian",
       "merged_into": null,
       "name": "Zakir Khan",
@@ -44364,11 +44528,17 @@
           "previous_keyword": "Zakir Khan",
           "previous_status": "candidate",
           "reviewed_at": "2026-09-08"
+        },
+        {
+          "manifest_id": "booking-research-2026-12-02-monthly-rotation-1",
+          "previous_keyword": "Zakir Khan comedian",
+          "previous_status": "verified",
+          "reviewed_at": "2026-12-02"
         }
       ],
       "research_state": "public_identity_review",
       "search_quality_keyword": "Zakir Khan comedian",
-      "search_quality_state": "clean",
+      "search_quality_state": "qualified",
       "slug": "zakir-khan",
       "source": "researched_directory_candidate",
       "status": "verified",
@@ -44454,5 +44624,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-02T15:38:15+05:30"
+  "updated_at": "2026-12-02T15:36:21+05:30"
 }

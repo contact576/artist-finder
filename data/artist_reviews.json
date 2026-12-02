@@ -36,6 +36,37 @@
           }
         ]
       }
+    ],
+    "zakir-khan": [
+      {
+        "events": [
+          {
+            "city": "Delhi",
+            "country": "India",
+            "date": "2025-11-01/02",
+            "date_precision": "dates are stated by a post-event attendee/professional post; independently spot-check promoter source",
+            "evidence_kind": "unconfirmed",
+            "name": "Papa Yaar",
+            "role": "not_verified",
+            "url": "https://www.linkedin.com/posts/divya-bhatiapr_last-weekend-delhi-laughed-coughed-and-activity-7391300683548811265-VFV8"
+          }
+        ],
+        "identity_confirmed": true,
+        "identity_note": "Named performing artist in dated event coverage.",
+        "life_status": "unknown",
+        "note": "Post-event professional account says Khan brought Papa Yaar to Indira Gandhi Indoor Stadium on these dates.",
+        "reviewed_at": "2026-09-08",
+        "search_keyword": "Zakir Khan comedian",
+        "search_note": "Distinct artist query reviewed for identity; search interest includes music/news and is not a ticket-demand measure.",
+        "search_quality": "clean",
+        "sources": [
+          {
+            "publisher": "LinkedIn / Divya Bhatia",
+            "title": "Zakir Khan Papa Yaar post-event account",
+            "url": "https://www.linkedin.com/posts/divya-bhatiapr_last-weekend-delhi-laughed-coughed-and-activity-7391300683548811265-VFV8"
+          }
+        ]
+      }
     ]
   },
   "reviews": {
@@ -65,6 +96,50 @@
           "publisher": "The Tribune / PTI",
           "title": "A R Rahman Wonderment Tour show",
           "url": "https://www.tribuneindia.com/news/entertainment/ar-rahman-posts-selfie-with-fans-after-the-wonderment-tour-show-joined-by-dhanush-on-stage/"
+        }
+      ]
+    },
+    "aditya-gadhvi": {
+      "events": [
+        {
+          "city": "Mumbai",
+          "country": "India",
+          "date": "2026-04-25",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "Aditya Gadhvi Live at Jio World Garden",
+          "role": "headline",
+          "url": "https://in.eventfaqs.com/2026/04/28/aditya-gadhvis-two-day-live-performance-presented-by-tribevibe-entertainment-concludes-in-mumbai/"
+        },
+        {
+          "city": "Mumbai",
+          "country": "India",
+          "date": "2026-04-26",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "Aditya Gadhvi Live at Jio World Garden",
+          "role": "headline",
+          "url": "https://in.eventfaqs.com/2026/04/28/aditya-gadhvis-two-day-live-performance-presented-by-tribevibe-entertainment-concludes-in-mumbai/"
+        }
+      ],
+      "identity_confirmed": true,
+      "identity_note": "Two completed headline shows and an existing verified artist identity.",
+      "life_status": "unknown",
+      "note": "Two completed consecutive headline nights at the same Mumbai venue are evidence of repeat programming. Paid admissions and North American draw remain unverified.",
+      "reviewed_at": "2026-12-02",
+      "search_keyword": "Aditya Gadhvi",
+      "search_note": "The full artist name identifies the performer. Keyword Planner estimates include interest in recorded material and news.",
+      "search_quality": "clean",
+      "sources": [
+        {
+          "publisher": "EVENTFAQS India",
+          "title": "Aditya Gadhvi’s two-day Mumbai showcase concludes",
+          "url": "https://in.eventfaqs.com/2026/04/28/aditya-gadhvis-two-day-live-performance-presented-by-tribevibe-entertainment-concludes-in-mumbai/"
+        },
+        {
+          "publisher": "The Free Press Journal",
+          "title": "Completed 26 April concert at Jio World Garden",
+          "url": "https://www.freepressjournal.in/lifestyle/turned-mumbai-into-gujarat-aditya-gadhvi-wraps-up-electrifying-2-day-concert-with-sky-high-fireworks-viral-moments"
         }
       ]
     },
@@ -249,6 +324,50 @@
           "publisher": "First India",
           "title": "Arijit Singh's Jaipur performance",
           "url": "https://storage.firstindia.co.in/public/epapers/January2025/173782990989.pdf"
+        }
+      ]
+    },
+    "arjn": {
+      "events": [
+        {
+          "city": "Kochi",
+          "country": "India",
+          "date": "2025-12-06",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "OCHA × Spotify Rap 91 at The Ground, Chakolas Mill",
+          "role": "support",
+          "url": "https://radioandmusic.com/entertainment/ocha-keralas-biggest-hip-hop-festival-successfully-wraps-its-3rd-edition/"
+        }
+      ],
+      "identity_confirmed": true,
+      "identity_note": "Label credits and press identify ARJN as Arjun Sunil. The Kochi recap credits the joint ARJN and KDS performance.",
+      "life_status": "unknown",
+      "note": "The OCHA evidence covers a festival slot shared with KDS. The Kalyani remix charts show recorded-music reach for a collaboration.",
+      "reviewed_at": "2026-12-02",
+      "search_keyword": "ARJN Malayalam rapper",
+      "search_note": "The short bare query can be confused with Arjun variants. The Malayalam rapper qualifier is narrower and requires a fresh market-specific measurement.",
+      "search_quality": "qualified",
+      "sources": [
+        {
+          "publisher": "Radio and Music",
+          "title": "OCHA third edition post-event recap",
+          "url": "https://radioandmusic.com/entertainment/ocha-keralas-biggest-hip-hop-festival-successfully-wraps-its-3rd-edition/"
+        },
+        {
+          "publisher": "MusiCulture",
+          "title": "OCHA × Spotify Rap 91 stage date and venue",
+          "url": "https://www.musiculture.in/raja-kumari-headlines-ocha-x-spotify-rap-91-stage-at-ocha-music-festival-2025-in-kochi/"
+        },
+        {
+          "publisher": "Money Verse Records and Def Jam India",
+          "title": "Sheriya official video and ARJN and KDS credits",
+          "url": "https://www.youtube.com/watch?v=q8H1ikm5DvY"
+        },
+        {
+          "publisher": "Variety India",
+          "title": "Kalyani remix chart results and label interview",
+          "url": "https://varietyindia.com/kalyani-shreya-ghoshal-remix-spotify-youtube-music-charts-exclusive/"
         }
       ]
     },
@@ -615,6 +734,45 @@
         }
       ]
     },
+    "gabri": {
+      "events": [
+        {
+          "city": "Kochi",
+          "country": "India",
+          "date": "2025-12-06",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "OCHA × Spotify Rap 91 at The Ground, Chakolas Mill",
+          "role": "support",
+          "url": "https://radioandmusic.com/entertainment/ocha-keralas-biggest-hip-hop-festival-successfully-wraps-its-3rd-edition/"
+        }
+      ],
+      "identity_confirmed": true,
+      "identity_note": "BookMyShow identifies the independent Kerala rapper by repertoire. The OCHA recap names Gabri among the first-day performers.",
+      "life_status": "unknown",
+      "note": "A completed festival slot is documented. A solo tour and paid audience size remain unverified.",
+      "reviewed_at": "2026-12-02",
+      "search_keyword": "Gabri Malayalam rapper",
+      "search_note": "The bare name also refers to other performers and unrelated names. Use the narrower Malayalam rapper query and wait for fresh measurements.",
+      "search_quality": "qualified",
+      "sources": [
+        {
+          "publisher": "Radio and Music",
+          "title": "OCHA third edition post-event recap",
+          "url": "https://radioandmusic.com/entertainment/ocha-keralas-biggest-hip-hop-festival-successfully-wraps-its-3rd-edition/"
+        },
+        {
+          "publisher": "MusiCulture",
+          "title": "OCHA × Spotify Rap 91 stage date and venue",
+          "url": "https://www.musiculture.in/raja-kumari-headlines-ocha-x-spotify-rap-91-stage-at-ocha-music-festival-2025-in-kochi/"
+        },
+        {
+          "publisher": "BookMyShow",
+          "title": "GABRI artist profile",
+          "url": "https://in.bookmyshow.com/person/gabri/2052959"
+        }
+      ]
+    },
     "gminxr": {
       "events": [
         {
@@ -670,6 +828,23 @@
           "publisher": "Mirchi",
           "title": "Hanumankind Goa return performance",
           "url": "https://mirchi.in/stories/music/hanumankind-is-back-rapper-performs-in-goa-after-knee-surgery/153195406"
+        }
+      ]
+    },
+    "hemu-gadhvi": {
+      "events": [],
+      "excluded_reason": "The Gujarati folk singer in the roster died in 1965. The Census of India district handbook records his life dates.",
+      "identity_confirmed": true,
+      "identity_note": "The Gujarati folk singer in the roster died in 1965. The Census of India district handbook records his life dates.",
+      "life_status": "deceased",
+      "note": "The Gujarati folk singer in the roster died in 1965. The Census of India district handbook records his life dates.",
+      "reviewed_at": "2026-12-02",
+      "search_quality": "unchecked",
+      "sources": [
+        {
+          "publisher": "Census of India",
+          "title": "District Census Handbook, Rajkot, profile of Hemu Gadhvi",
+          "url": "https://censusindia.gov.in/nada/index.php/catalog/408/download/1280/DH_2011_2409_PART_A_DCHB_RAJKOT.pdf#page=143"
         }
       ]
     },
@@ -899,6 +1074,101 @@
           "publisher": "Mint",
           "title": "Kunal Kamra's Naya Bharat show audience summoned by Mumbai Police",
           "url": "https://www.livemint.com/news/india/kunal-kamras-naya-bharat-show-audience-summoned-by-mumbai-police-what-does-law-say-11743509075426.html"
+        }
+      ]
+    },
+    "m-s-subbulakshmi": {
+      "events": [],
+      "excluded_reason": "The Carnatic vocalist M. S. Subbulakshmi died on 11 December 2004, as confirmed by the Government of India.",
+      "identity_confirmed": true,
+      "identity_note": "The Carnatic vocalist M. S. Subbulakshmi died on 11 December 2004, as confirmed by the Government of India.",
+      "life_status": "deceased",
+      "note": "The Carnatic vocalist M. S. Subbulakshmi died on 11 December 2004, as confirmed by the Government of India.",
+      "reviewed_at": "2026-12-02",
+      "search_quality": "unchecked",
+      "sources": [
+        {
+          "publisher": "Press Information Bureau",
+          "title": "The inimitable M. S. Subbulakshmi",
+          "url": "https://www.pib.gov.in/newsite/printrelease.aspx?lang=2&reg=48&relid=149779"
+        },
+        {
+          "publisher": "Prime Minister’s Office",
+          "title": "Prime Minister’s condolence on the death of M. S. Subbulakshmi",
+          "url": "https://www.archivepmo.nic.in/drmanmohansingh/press-details.php?nodeid=105"
+        }
+      ]
+    },
+    "mannat-noor": {
+      "events": [
+        {
+          "city": "Jalandhar",
+          "country": "India",
+          "date": "2026-11-05",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "Jashan-e-Diwali 2.0 at CT Group of Institutions, Maqsudan",
+          "role": "support",
+          "url": "https://www.tribuneindia.com/news/jalandhar/ninja-regales-3500-students-staff-at-jashan-e-diwali-2-0/amp/"
+        }
+      ],
+      "identity_confirmed": true,
+      "identity_note": "Both reports name the Punjabi singer as a performer. The campus recap specifies 5 November.",
+      "life_status": "unknown",
+      "note": "Campus supporting slot on a multi-act bill. Paid draw, solo headlining and independent tour demand remain unverified.",
+      "reviewed_at": "2026-12-02",
+      "search_keyword": "Mannat Noor",
+      "search_note": "The full artist name identifies the performer. Search can reflect recorded music and other media.",
+      "search_quality": "clean",
+      "sources": [
+        {
+          "publisher": "The Tribune",
+          "title": "Jashan-e-Diwali 2.0 live stage recap",
+          "url": "https://www.tribuneindia.com/news/jalandhar/ninja-regales-3500-students-staff-at-jashan-e-diwali-2-0/amp/"
+        },
+        {
+          "publisher": "City Air News",
+          "title": "Jashan-e-Diwali 2.0 dated campus recap",
+          "url": "https://www.cityairnews.com/content/ct-group-of-institutions-maqsudan-celebrates-jashan-e-diwali-20-with-star-studded-live-concert-by-ninja-around-3500-people-join-the-grand-festive-extravaganza"
+        }
+      ]
+    },
+    "mhr": {
+      "events": [
+        {
+          "city": "Kochi",
+          "country": "India",
+          "date": "2025-12-06",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "OCHA × Spotify Rap 91 at The Ground, Chakolas Mill",
+          "role": "support",
+          "url": "https://radioandmusic.com/entertainment/ocha-keralas-biggest-hip-hop-festival-successfully-wraps-its-3rd-edition/"
+        }
+      ],
+      "identity_confirmed": true,
+      "identity_note": "Universal Music credits M.H.R. as a vocalist and the OCHA recap identifies MHR as a first-day performer.",
+      "life_status": "unknown",
+      "note": "OCHA confirms a completed festival appearance. Solo headlining and paid attendance remain unverified.",
+      "reviewed_at": "2026-12-02",
+      "search_keyword": "MHR Malayalam rapper",
+      "search_note": "The bare three-letter acronym has unrelated uses. The qualified Malayalam rapper query requires a fresh measurement.",
+      "search_quality": "qualified",
+      "sources": [
+        {
+          "publisher": "Radio and Music",
+          "title": "OCHA third edition post-event recap",
+          "url": "https://radioandmusic.com/entertainment/ocha-keralas-biggest-hip-hop-festival-successfully-wraps-its-3rd-edition/"
+        },
+        {
+          "publisher": "MusiCulture",
+          "title": "OCHA × Spotify Rap 91 stage date and venue",
+          "url": "https://www.musiculture.in/raja-kumari-headlines-ocha-x-spotify-rap-91-stage-at-ocha-music-festival-2025-in-kochi/"
+        },
+        {
+          "publisher": "Universal Music India",
+          "title": "Munthirichar recording credits",
+          "url": "https://www.youtube.com/watch?v=APUVHTkPDg0"
         }
       ]
     },
@@ -1427,6 +1697,40 @@
         }
       ]
     },
+    "sharry-mann": {
+      "events": [
+        {
+          "city": "New Chandigarh",
+          "country": "India",
+          "date": "2026-11-28",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "That Era North India Tour at Omaxe World Street",
+          "role": "headline",
+          "url": "https://www.tribuneindia.com/news/entertainment/sharry-mann-kicks-off-that-era-tour-2026-with-a-grand-chandigarh-concert-draws-10000-fans/amp"
+        }
+      ],
+      "identity_confirmed": true,
+      "identity_note": "The Tribune reports the Punjabi singer opening his tour on the Saturday before its 30 November publication. The dated guide agrees.",
+      "life_status": "unknown",
+      "note": "A completed headline tour opener documents a return to the India stage for an established artist. The rest of the itinerary and paid attendance need separate verification.",
+      "reviewed_at": "2026-12-02",
+      "search_keyword": "Sharry Mann",
+      "search_note": "The full stage name identifies the performer. Search can reflect recorded music and comeback coverage.",
+      "search_quality": "clean",
+      "sources": [
+        {
+          "publisher": "The Tribune",
+          "title": "Sharry Mann opens That Era Tour at Omaxe World Street",
+          "url": "https://www.tribuneindia.com/news/entertainment/sharry-mann-kicks-off-that-era-tour-2026-with-a-grand-chandigarh-concert-draws-10000-fans/amp"
+        },
+        {
+          "publisher": "Discography India",
+          "title": "Chandigarh 2026 concert guide with 28 November date",
+          "url": "https://discography.in/articles/concerts-in-chandigarh-2026"
+        }
+      ]
+    },
     "shinda-kahlon": {
       "events": [
         {
@@ -1698,6 +2002,60 @@
         }
       ]
     },
+    "taba-chake": {
+      "events": [
+        {
+          "city": "Udaipur",
+          "country": "India",
+          "date": "2026-02-07",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "Vedanta Udaipur World Music Festival at Fateh Sagar Paal",
+          "role": "festival",
+          "url": "https://thetimesofudaipur.com/vedanta-udaipur-world-music-festival-2026-continues-its-cultural-celebration-with-a-global-line-up-on-day-2/"
+        },
+        {
+          "city": "New Delhi",
+          "country": "India",
+          "date": "2026-02-22",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "North East Music Festival – Sound Without Conflict",
+          "role": "festival",
+          "url": "https://www.mid-day.com/amp/mumbai/mumbai-news/article/mumbai-diary-monday-dossier-rahul-gandhis-unexpected-chat-with-rock-band-parikrama-23618912?button=next"
+        }
+      ],
+      "identity_confirmed": true,
+      "identity_note": "The published Udaipur schedule and completed-show reporting identify the same Arunachal indie-folk artist.",
+      "life_status": "unknown",
+      "note": "Two completed festival sets in different markets support live activity. The billing and paid draw of a solo tour remain unverified.",
+      "reviewed_at": "2026-12-02",
+      "search_keyword": "Taba Chake",
+      "search_note": "The full artist name identifies the performer. Keyword Planner estimates include interest in recorded material and news.",
+      "search_quality": "clean",
+      "sources": [
+        {
+          "publisher": "The Times of Udaipur",
+          "title": "Udaipur World Music Festival Day 2 recap",
+          "url": "https://thetimesofudaipur.com/vedanta-udaipur-world-music-festival-2026-continues-its-cultural-celebration-with-a-global-line-up-on-day-2/"
+        },
+        {
+          "publisher": "SEHER",
+          "title": "Udaipur World Music Festival programme",
+          "url": "https://udaipurworldmusicfestival.com/uwmf2026/schedule.php"
+        },
+        {
+          "publisher": "Mid-day",
+          "title": "North East Music Festival account including Taba Chake’s set",
+          "url": "https://www.mid-day.com/amp/mumbai/mumbai-news/article/mumbai-diary-monday-dossier-rahul-gandhis-unexpected-chat-with-rock-band-parikrama-23618912?button=next"
+        },
+        {
+          "publisher": "Rahul Gandhi",
+          "title": "North East Music Festival attendee recap",
+          "url": "https://www.youtube.com/watch?v=oUDvLcLAD5g"
+        }
+      ]
+    },
     "talwiinder": {
       "events": [
         {
@@ -1774,6 +2132,40 @@
           "publisher": "Government of India",
           "title": "Government condolence notice identifying the musician",
           "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2084714&lang=2&reg=48"
+        }
+      ]
+    },
+    "varun-grover": {
+      "events": [
+        {
+          "city": "Bengaluru",
+          "country": "India",
+          "date": "2025-01-24",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "Nothing Makes Sense at Prestige Centre for Performing Arts",
+          "role": "headline",
+          "url": "https://www.pcpa.co.in/blogs/news/jan-rewinds-a-month-of-laughter-at-pcpa"
+        }
+      ],
+      "identity_confirmed": true,
+      "identity_note": "The host venue names Varun Grover, his solo comedy special and the completed 24 January set.",
+      "life_status": "unknown",
+      "note": "One completed solo theatre show documents headline activity. Repeat touring and paid draw are unverified in this pass.",
+      "reviewed_at": "2026-12-02",
+      "search_keyword": "Varun Grover",
+      "search_note": "The query identifies the comedian and can include interest in his writing, lyrics and film work.",
+      "search_quality": "clean",
+      "sources": [
+        {
+          "publisher": "Prestige Centre for Performing Arts",
+          "title": "January comedy recap with Varun Grover’s performed set",
+          "url": "https://www.pcpa.co.in/blogs/news/jan-rewinds-a-month-of-laughter-at-pcpa"
+        },
+        {
+          "publisher": "Prestige Centre for Performing Arts",
+          "title": "Nothing Makes Sense event page",
+          "url": "https://www.pcpa.co.in/pages/nothing-makes-sense-ft-varun-grover"
         }
       ]
     },
@@ -1906,29 +2298,39 @@
     "zakir-khan": {
       "events": [
         {
-          "city": "Delhi",
+          "city": "New Delhi",
           "country": "India",
-          "date": "2025-11-01/02",
-          "date_precision": "dates are stated by a post-event attendee/professional post; independently spot-check promoter source",
-          "evidence_kind": "unconfirmed",
-          "name": "Papa Yaar",
-          "role": "not_verified",
-          "url": "https://www.linkedin.com/posts/divya-bhatiapr_last-weekend-delhi-laughed-coughed-and-activity-7391300683548811265-VFV8"
+          "date": "2025-11-02",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "Papa Yaar at Indira Gandhi Indoor Stadium",
+          "role": "headline",
+          "url": "https://indianexpress.com/article/opinion/columns/thank-you-zakir-the-stadium-became-an-intimate-space-10350367/"
         }
       ],
       "identity_confirmed": true,
-      "identity_note": "Named performing artist in dated event coverage.",
+      "identity_note": "The 7 November firsthand account documents the previous Sunday show, 2 November. The dated listing matches its venue and weekend.",
       "life_status": "unknown",
-      "note": "Post-event professional account says Khan brought Papa Yaar to Indira Gandhi Indoor Stadium on these dates.",
-      "reviewed_at": "2026-09-08",
+      "note": "Previously unconfirmed event replaced with an exact-day firsthand account. He announced a multi-year break from live shows in January 2026. Confirm availability before any outreach.",
+      "reviewed_at": "2026-12-02",
       "search_keyword": "Zakir Khan comedian",
-      "search_note": "Distinct artist query reviewed for identity; search interest includes music/news and is not a ticket-demand measure.",
-      "search_quality": "clean",
+      "search_note": "The existing comedian qualifier identifies the performer. Searches can reflect filmed specials and news.",
+      "search_quality": "qualified",
       "sources": [
         {
-          "publisher": "LinkedIn / Divya Bhatia",
-          "title": "Zakir Khan Papa Yaar post-event account",
-          "url": "https://www.linkedin.com/posts/divya-bhatiapr_last-weekend-delhi-laughed-coughed-and-activity-7391300683548811265-VFV8"
+          "publisher": "The Indian Express",
+          "title": "Firsthand account of the Sunday Papa Yaar show",
+          "url": "https://indianexpress.com/article/opinion/columns/thank-you-zakir-the-stadium-became-an-intimate-space-10350367/"
+        },
+        {
+          "publisher": "Hindustan Times",
+          "title": "Dated Papa Yaar venue and weekend listing",
+          "url": "https://www.hindustantimes.com/htcity/htcity-delhi-junction/ht-city-delhi-junction-catch-it-live-on-1-november-2025-101761976309624.html"
+        },
+        {
+          "publisher": "The Indian Express",
+          "title": "Zakir Khan announces extended touring break",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/zakir-khan-confirms-five-year-break-from-comedy-to-focus-on-his-health-10484606/lite/"
         }
       ]
     },
@@ -1952,5 +2354,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-02"
+  "updated_at": "2026-12-02"
 }
