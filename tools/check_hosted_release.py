@@ -64,6 +64,7 @@ def main():
     status, raw = get('/api/dashboard')
     assert status == 200, 'Authenticated dashboard failed'
     payload = json.loads(raw)
+    assert not payload.get('read_only'), 'Dashboard is serving a saved copy. Check GitHub access.'
     rows = {row['slug']: row for row in payload['artists']}
     assert len(rows) >= 1190, 'Updated roster not deployed'
     assert rows['kk']['status'] == 'inactive', 'KK not archived'
@@ -74,7 +75,9 @@ def main():
             assert not row['summary_eligible'], 'Unqualified artist leaked into totals'
     status, raw = get('/dashboard-data.json')
     assert status == 200, 'Static-compatible dashboard endpoint failed'
-    other = {row['slug']: (row['status'], row['measurement_keyword']) for row in json.loads(raw)['artists']}
+    other_payload = json.loads(raw)
+    assert not other_payload.get('read_only'), 'Initial dashboard is serving a saved copy.'
+    other = {row['slug']: (row['status'], row['measurement_keyword']) for row in other_payload['artists']}
     assert other == {slug: (row['status'], row['measurement_keyword']) for slug, row in rows.items()}, 'Roster read paths disagree'
     status, raw = get('/api/v1/favorites')
     assert status == 200 and isinstance(json.loads(raw).get('favorites'), list), 'Favorites read failed'

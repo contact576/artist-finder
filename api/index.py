@@ -93,7 +93,9 @@ class GitHubError(SafeError):
 
 
 class GitHubAuthorizationError(GitHubError):
-    pass
+    def __init__(self, message: str, status: int | None = None) -> None:
+        super().__init__(message)
+        self.status = status
 
 
 class GitHubNotFound(GitHubError):
@@ -241,7 +243,7 @@ class GitHubAdapter:
             if exc.code in (409, 422):
                 raise GitHubConflict("Roster changed remotely; please retry.") from None
             if exc.code in (401, 403):
-                raise GitHubAuthorizationError(f"{operation} is not authorized.") from None
+                raise GitHubAuthorizationError(f"{operation} is not authorized.", exc.code) from None
             if exc.code == 404:
                 raise GitHubNotFound(f"{operation} was not found.") from None
             raise GitHubError(f"{operation} failed.") from None
@@ -432,8 +434,10 @@ def _payload_measurement_timestamp(payload: dict[str, Any]) -> str | None:
 
 class DashboardApp:
     def __init__(self, dashboard_root: Path = DASHBOARD_ROOT, adapter: Any | None = None,
-                 payload_builder: Any | None = None) -> None:
+                 payload_builder: Any | None = None,
+                 favorites_path: Path = BASE / FAVORITES_STATE_PATH) -> None:
         self.dashboard_root = dashboard_root.resolve()
+        self.favorites_path = favorites_path
         self.adapter = adapter
         # The roster SHA is the durable mutation version.  A warm Vercel
         # instance still reads that SHA on each dashboard request, but avoids
@@ -447,8 +451,39 @@ class DashboardApp:
     def github(self) -> Any:
         return self.adapter if self.adapter is not None else GitHubAdapter()
 
+    def _deployed_snapshot(self, failure: SafeError) -> bytes:
+        """Serve the private build only on reads. Never supply a stale SHA to a write."""
+        try:
+            payload = json.loads((self.dashboard_root / "dashboard-data.json").read_bytes())
+            if (not isinstance(payload, dict) or payload.get("mode") != "live"
+                    or payload.get("schema_version") != 2 or not payload.get("generated_at")
+                    or not isinstance(payload.get("artists"), list) or not payload["artists"]
+                    or not isinstance(payload.get("months"), list) or not payload["months"]):
+                raise ValueError()
+            slugs = {row["slug"] for row in payload["artists"]}
+            if len(slugs) != len(payload["artists"]):
+                raise ValueError()
+            payload["data_updated_at"] = _payload_measurement_timestamp(payload)
+        except (OSError, KeyError, TypeError, ValueError, AttributeError):
+            raise SafeError("The live roster and saved dashboard are unavailable.") from None
+        # A missing or invalid file is unknown, never an empty set. Do not send the audit log.
+        try:
+            saved = _validate_favorites_state(json.loads(self.favorites_path.read_bytes()), slugs)
+            favorites = saved["favorites"]
+        except (OSError, ValueError):
+            favorites = None
+        reason = "unavailable"
+        if isinstance(failure, GitHubAuthorizationError):
+            reason = "credentials_rejected" if failure.status == 401 else "access_denied"
+        payload["read_only"] = {"reason": reason, "favorites": favorites}
+        return _json_bytes(payload)
+
     def dashboard_bytes(self) -> bytes:
-        registry, sha = self.github().get_roster()
+        try:
+            registry, sha = self.github().get_roster()
+        except (GitHubError, ConfigurationError) as exc:
+            # Retry GitHub on the next request, even on a warm instance.
+            return self._deployed_snapshot(exc)
         with self._dashboard_cache_lock:
             if self._dashboard_cache_sha == sha and self._dashboard_cache_bytes is not None:
                 return self._dashboard_cache_bytes
@@ -1037,7 +1072,7 @@ def _selftest() -> int:
             return {"fixture": True, "artists": artists, "months": ["2026-08"],
                     "default_month": "2026-08", "network": "GOOGLE_SEARCH_AND_PARTNERS"}
 
-        app = DashboardApp(temp, fake, fixture_payload)
+        app = DashboardApp(temp, fake, fixture_payload, temp / "favorites.json")
         server = ThreadingHTTPServer(("127.0.0.1", 0), make_handler(app))
         thread = threading.Thread(target=server.serve_forever, daemon=True)
         thread.start()
@@ -1124,7 +1159,46 @@ def _selftest() -> int:
         static_reload_data = json.loads(gzip.decompress(static_reload_body))
         reloaded_artist = dashboard_reload_data["artists"][0] if dashboard_reload_data["artists"] else {}
         static_artist = static_reload_data["artists"][0] if static_reload_data["artists"] else {}
+
+        # Reproduce an outage after a successful read on the same instance.
+        class Offline:
+            def get_roster(self):
+                raise GitHubAuthorizationError("Roster read is not authorized.", 401)
+
+        app.adapter = Offline()
+        snapshot_file = temp / "dashboard-data.json"
+        invalid_snapshot, _, _ = request("GET", "/api/dashboard", cookie=cookie)
+        snapshot_file.write_bytes(_json_bytes({
+            **dashboard_data, "schema_version": 2, "mode": "live",
+            "generated_at": "2026-09-10T00:00:00Z",
+        }))
+        unknown_favorites = json.loads(app.dashboard_bytes())["read_only"]["favorites"]
+        app.favorites_path.write_bytes(_json_bytes({
+            "schema_version": 1, "favorites": ["fixture-artist"], "audit": [{"private": True}],
+        }))
+        logged_out_api, _, _ = request("GET", "/api/dashboard")
+        logged_out_static, _, _ = request("GET", "/dashboard-data.json")
+        offline_api, offline_headers, offline_body = request("GET", "/api/dashboard", cookie=cookie, gzip_ok=True)
+        offline_static, _, offline_static_body = request("GET", "/dashboard-data.json", cookie=cookie, gzip_ok=True)
+        offline_data = json.loads(gzip.decompress(offline_body))
+        offline_write, _, _ = request("POST", "/api/artists/fixture-artist/favorite",
+                                      {"favorite": True}, cookie=cookie, csrf=csrf)
+        raw_favorites, _, _ = request("GET", "/" + FAVORITES_STATE_PATH, cookie=cookie)
+        app.adapter = fake
+        recovered = json.loads(app.dashboard_bytes())
         checks = [
+            ("outage never serves a fixture or invents empty favorites",
+             invalid_snapshot == 503 and unknown_favorites is None),
+            ("snapshot keeps login and file restrictions",
+             logged_out_api == 401 and logged_out_static == 303 and raw_favorites != 200
+             and "no-store" in offline_headers.get("cache-control", "")),
+            ("both protected read paths return the same saved copy without audit data",
+             offline_api == offline_static == 200 and offline_data == json.loads(gzip.decompress(offline_static_body))
+             and offline_data["read_only"] == {"reason": "credentials_rejected", "favorites": ["fixture-artist"]}
+             and offline_data["artists"] == dashboard_data["artists"]
+             and offline_data["data_updated_at"] == "2026-09-08T10:00:00+00:00"),
+            ("outage cannot acknowledge a favorite write and recovery uses the live roster",
+             offline_write == 503 and "read_only" not in recovered and recovered == dashboard_reload_data),
             ("health reveals no data", health == 200),
             ("dashboard redirects to login", denied == 303 and denied_headers.get("location") == "/login"),
             ("invalid password rejected", login_bad == 401),

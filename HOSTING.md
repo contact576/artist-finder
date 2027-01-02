@@ -89,6 +89,17 @@ stored and calculated separately; never sum US and CA search volume.
 
 ## Recovery and rollback
 
+If GitHub rejects the roster read or cannot be reached, signed-in visitors can
+browse the deployed dashboard and saved favorites in read-only mode. The banner
+shows the build date. The Google fetch date still comes from the measurements.
+Missing favorites are shown as unavailable. Mutations always need live GitHub
+access. **Retry connection** reloads the live roster once access returns.
+
+An HTTP 200 on `/healthz` checks the handler only. Verify a signed-in dashboard
+load after each release and check for the read-only banner. The authenticated
+`tools/check_hosted_release.py` check treats a saved copy as degraded service.
+Never use a public static export to work around an outage.
+
 If a refresh fails, keep the last successful dashboard and inspect the
 non-secret job log/status. Do not erase retained measurements or rewrite an
 immutable monthly run. Correct the cause, rerun the guarded refresh, and deploy

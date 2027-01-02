@@ -96,6 +96,7 @@
   }
   function isFavorite(row) { return state.favoriteSlugs.has(row.slug); }
   function favoriteButton(row, extraClass = '') {
+    if (state.readOnly && !state.favoritesLoaded) return '<span class="unknown" title="Favorites unavailable">—</span>';
     const active = isFavorite(row);
     const pending = state.bulkPending || state.favoritePending.has(row.slug);
     const action = pending ? 'Saving Favorite' : active ? 'Remove from Favorites' : 'Add to Favorites';
@@ -182,7 +183,7 @@
     $('#category-nav').innerHTML = `<button type="button" class="${current ? '' : 'active'}" data-genre="" role="listitem"><span>All combined</span><span>${fmt(rows.length)}</span></button>${ordered.map(niche => `<button type="button" class="${current === niche.id ? 'active' : ''}" data-genre="${escapeHtml(niche.id)}" role="listitem"><span>${escapeHtml(niche.name)}</span><span>${fmt(rows.filter(row => row.primary_genre === niche.id).length)}</span></button>`).join('')}`;
     const favorites = $('#favorites-nav');
     favorites.classList.toggle('active', state.favoritesOnly); favorites.setAttribute('aria-pressed', String(state.favoritesOnly));
-    $('#favorites-count').textContent = fmt(state.favoriteSlugs.size);
+    $('#favorites-count').textContent = state.readOnly && !state.favoritesLoaded ? '—' : fmt(state.favoriteSlugs.size);
     $('#review-nav').classList.toggle('active', !state.favoritesOnly && $('#status-filter').value === 'candidate');
     $('#archive-nav').classList.toggle('active', !state.favoritesOnly && $('#status-filter').value === 'inactive');
   }
@@ -391,6 +392,7 @@
     }).join('') : `<tr class="empty-row"><td colspan="16"><div class="empty">${state.favoritesOnly ? 'No favorite artists match these filters. Use the star button to save an artist, or adjust the existing filters.' : 'No artists match these filters. Try All combined, another booking check, or a different roster scope.'}</div></td></tr>`;
     $$('.sort').forEach(button => button.setAttribute('aria-sort', button.dataset.sort === state.sort ? (state.direction === 1 ? 'ascending' : 'descending') : 'none'));
     renderPagination(pages); renderBulkControls(visible); drawCharts($('#artist-body'));
+    if (state.readOnly) disableEdits($('#artist-body').closest('table'));
   }
   function renderPagination(pages) {
     const button = page => `<button type="button" data-page="${page}" class="${page === state.page ? 'active' : ''}" aria-label="Page ${page}"${page === state.page ? ' aria-current="page"' : ''}>${page}</button>`;
@@ -447,6 +449,7 @@
       : 'Booking eligibility has not been calculated in this dashboard payload.';
     $('#detail-content').innerHTML = `<header class="detail-header"><p class="eyebrow">${escapeHtml(genreLabel(row.primary_genre))}</p><h2 id="detail-name">${escapeHtml(row.name)}</h2><p>${badge(title(row.status), toneForStatus(row.status))} ${badge(row.keyword_review_state === 'approved' ? 'Keyword approved' : 'Keyword review pending', row.keyword_review_state === 'approved' ? 'good' : 'warn')}</p><p>${row.keyword_review_state === 'approved' ? 'Approved measurement keyword' : 'Measurement query pending review'}: <strong>${escapeHtml(row.measurement_keyword || selectedSource.keyword || 'Pending')}</strong></p><div class="detail-actions">${favoriteButton(row, 'detail-favorite')}<button type="button" class="secondary-action" data-artist-action="edit">Edit artist</button><button type="button" class="secondary-action" data-artist-action="reassign">Reassign category</button><button type="button" class="secondary-action" data-artist-action="keyword">Add or replace keyword</button><button type="button" class="secondary-action" data-artist-action="${statusAction}">${statusLabel}</button></div></header><section class="geo-detail-grid">${cards}</section><section class="detail-grid"><article class="detail-block"><h3>Booking eligibility</h3><p>${eligibilityDetail}</p></article><article class="detail-block"><h3>Measurement provenance</h3><p>Mapping quality: ${escapeHtml(selectedMapping.label)}<br>Mapping result: ${escapeHtml(selectedSource.result_text || selectedSource.mapping_quality?.result_text || 'Not recorded')}<br>Close variants: ${escapeHtml(variants.join(', ') || 'None recorded')}<br>Last fetched: ${escapeHtml(selectedSource.last_updated || selectedSource.fetched_at || row.fetched_at || 'Not recorded')}</p></article><article class="detail-block"><h3>Contamination review</h3><p>Status: ${escapeHtml(row.contamination_status || 'Not recorded')}<br>${escapeHtml(row.contamination_note || 'No contamination note recorded.')}</p></article><article class="detail-block"><h3>Identity evidence</h3><p>Type: ${escapeHtml(evidence.kind || 'Unknown')}<br>Research state: ${escapeHtml(row.research_state || 'Not recorded')}<br>Curated: ${row.curated === true ? 'Yes' : 'No'}<br>Reviewed: ${escapeHtml(evidence.reviewed_at || row.last_reviewed || 'Not reviewed')}<br>${escapeHtml(evidence.note || 'No evidence note recorded.')}${evidence.url ? `<br><a href="${escapeHtml(evidence.url)}" target="_blank" rel="noopener noreferrer">Open evidence</a>` : ''}</p></article><article class="detail-block"><h3>Audit trail and aliases</h3><p>First seen: ${escapeHtml(row.first_seen || 'Not recorded')}<br>Aliases: ${escapeHtml((row.aliases || []).join(', ') || 'None recorded')}<br>Niche tags: ${escapeHtml((row.niche_tags || []).map(genreLabel).join(', ') || 'None recorded')}<br>${escapeHtml((row.needs_attention || []).join(' ') || 'No active review warning.')}</p></article></section>`;
     const dialog = $('#artist-detail');
+    if (state.readOnly) disableEdits(dialog);
     if (!dialog.open) dialog.showModal();
     drawCharts($('#detail-content')); $('#close-detail').focus();
   }
@@ -480,6 +483,7 @@
   async function apiRequest(path, options = {}, retried = false) {
     const method = (options.method || 'GET').toUpperCase();
     const mutation = ['POST', 'PATCH', 'PUT', 'DELETE'].includes(method);
+    if (state.readOnly && mutation) throw new Error('Editing is paused until GitHub reconnects.');
     const headers = { ...(options.headers || {}) };
     if (mutation) {
       const meta = await ensureMeta();
@@ -495,6 +499,7 @@
     return body;
   }
   async function loadFavorites() {
+    if (state.readOnly) return;
     try {
       const result = await apiRequest('/api/v1/favorites', { method: 'GET' });
       state.favoriteSlugs = new Set((result.favorites || []).filter(slug => state.data.artists.some(row => row.slug === slug)));
@@ -688,6 +693,12 @@
       if (!response.ok) response = await fetch('dashboard-data.json', { cache: 'no-store' });
       if (!response.ok) throw new Error(`Dashboard data reload failed: ${response.status}`);
       const data = await response.json();
+      if (data.read_only) {
+        // Keep the open session's confirmed edits instead of reverting to an older build.
+        showReadOnly(data, true);
+        renderAll();
+        return null;
+      }
       const selectedMonth = state.month;
       state.data = data;
       state.month = data.months?.includes(selectedMonth) ? selectedMonth : data.default_month || selectedMonth;
@@ -700,7 +711,7 @@
   }
   const pause = milliseconds => new Promise(resolve => window.setTimeout(resolve, milliseconds));
   function setRefreshControl(running) {
-    $('#refresh-data').disabled = running;
+    $('#refresh-data').disabled = running || Boolean(state.readOnly);
     $('#refresh-data').textContent = running ? 'Refreshing…' : 'Refresh data';
   }
   async function pollRefresh(jobId) {
@@ -936,18 +947,56 @@
     window.addEventListener('resize', () => drawCharts());
   }
 
+  function disableEdits(root) {
+    $$('[data-favorite], [data-row-status], [data-artist-action], [data-select-artist], #select-page, #add-artist, #refresh-data, #bulk-status, #bulk-favorite', root)
+      .forEach(control => { control.disabled = true; control.title = 'Editing is paused until GitHub reconnects.'; });
+  }
+
+  function showReadOnly(data, keepCurrent = false) {
+    state.readOnly = true;
+    document.body.classList.add('read-only');
+    clearArtistSelection(false);
+    const { favorites, reason } = data.read_only;
+    if (!keepCurrent && Array.isArray(favorites)) {
+      state.favoriteSlugs = new Set(favorites);
+      state.favoritesLoaded = true;
+    }
+    $('#favorites-nav').disabled = !state.favoritesLoaded;
+    const problem = reason === 'credentials_rejected' ? 'GitHub rejected the site’s credentials.'
+      : reason === 'access_denied' ? 'GitHub denied access to the roster.' : 'The live roster is unavailable.';
+    const source = keepCurrent ? 'Keeping the data already loaded.' : `Showing the copy saved on ${String(data.generated_at).slice(0, 10)}.`;
+    $('#saved-copy-message').textContent = [problem, source, state.favoritesLoaded ? '' : 'Favorites are unavailable.', 'Edits and manual refreshes are paused.'].filter(Boolean).join(' ');
+    $('#saved-copy').classList.remove('hidden');
+    $('#retry-connection').onclick = () => location.reload();
+    disableEdits(document);
+  }
+
   async function render(data) {
     state.data = data; state.month = data.default_month || data.months?.[0] || null;
     if (!state.month) throw new Error('No monthly search values were supplied.');
+    if (data.read_only) showReadOnly(data);
     updateSourceMeta(data);
     await loadFavorites();
-    renderControls(); bind(); renderAll(); loadDashboardStatus(); $('#loading').classList.add('done');
+    renderControls(); bind(); renderAll();
+    if (!state.readOnly) loadDashboardStatus();
+    $('#loading').classList.add('done');
   }
 
   fetch('dashboard-data.json', { cache: 'no-store' })
-    .then(response => response.ok ? response.json() : Promise.reject(new Error(`Data load failed: ${response.status}`)))
-    .then(render)
+    .then(response => {
+      if (response.status === 401 || (response.redirected && new URL(response.url).pathname === '/login')) { location.replace('/login'); return; }
+      if (!response.ok) throw new Error(`Data load failed: ${response.status}`);
+      return response.json();
+    })
+    .then(data => data && render(data))
     .catch(error => {
-      const loading = $('#loading'); loading.classList.add('error'); loading.innerHTML = `<span>Dashboard could not load: ${escapeHtml(error.message)}. Use the local launcher rather than opening the HTML file directly.</span>`;
+      const loading = $('#loading');
+      loading.classList.add('error');
+      loading.textContent = location.protocol === 'file:' ? 'Use the local launcher to open this dashboard.'
+        : `The dashboard could not load. ${error.message} Please retry in a moment.`;
+      const retry = document.createElement('button');
+      retry.className = 'secondary-action'; retry.textContent = 'Try again';
+      retry.onclick = () => location.reload();
+      loading.append(retry);
     });
 })();

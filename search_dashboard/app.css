@@ -28,7 +28,10 @@ a { color: var(--indigo); }
 .skip:focus { top: 1rem; }
 #loading { position: fixed; inset: 0; z-index: 90; display: grid; place-items: center; background: rgba(255,255,255,.96); color: var(--muted); font-weight: 700; letter-spacing: .02em; transition: opacity .2s ease; }
 #loading.done { opacity: 0; pointer-events: none; }
-#loading.error { align-content: center; padding: 2rem; text-align: center; color: var(--negative); }
+#loading.error { align-content: center; gap: 1rem; padding: 2rem; text-align: center; color: var(--negative); }
+#saved-copy { display: flex; align-items: center; justify-content: space-between; gap: .75rem; flex-wrap: wrap; }
+.read-only .favorite-toggle:disabled, .read-only .row-status-toggle:disabled, .read-only input[type="checkbox"]:disabled { cursor: not-allowed; }
+.read-only .row-status-toggle:disabled { opacity: .58; }
 .app-shell { display: grid; grid-template-columns: 238px minmax(0, 1fr); min-height: 100vh; }
 .sidebar { position: sticky; top: 0; height: 100vh; overflow: auto; border-right: 1px solid var(--line); background: var(--paper); padding: 1.25rem .75rem; }
 .brand, .mobile-brand { display: flex; align-items: center; gap: .65rem; color: #202a3b; font-size: .88rem; font-weight: 800; line-height: 1.1; }
