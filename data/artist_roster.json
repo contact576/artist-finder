@@ -13715,23 +13715,31 @@
     },
     "gaurav-kapoor": {
       "aliases": [],
-      "contamination_note": null,
-      "contamination_status": "unchecked",
+      "contamination_note": "The near-identical name Gaurav Kapur belongs to a cricket presenter. The comedian qualifier requires fresh measurements.",
+      "contamination_status": "reviewed",
       "curated": true,
       "entity_type": "artist",
       "first_seen": "2026-08-21",
       "identity_evidence": {
-        "kind": "directory_or_festival_candidate",
-        "note": "Canonical live-arts candidate from a category-level official festival/directory source. Not an individual identity verification.",
-        "reviewed_at": "2026-08-21",
-        "url": "https://nh7.in/"
+        "kind": "booking_research",
+        "note": "Gaurav Kapoor is named in the post-event account.",
+        "reviewed_at": "2027-01-02",
+        "url": "https://www.hindustantimes.com/cities/repertwahr-day2-magic-of-shabd-rang-and-mahol-at-the-fest-101734861534689-amp.html"
       },
-      "keyword_review_state": "pending",
+      "identity_evidence_history": [
+        {
+          "kind": "directory_or_festival_candidate",
+          "note": "Canonical live-arts candidate from a category-level official festival/directory source. Not an individual identity verification.",
+          "reviewed_at": "2026-08-21",
+          "url": "https://nh7.in/"
+        }
+      ],
+      "keyword_review_state": "approved",
       "languages": [
         "Various"
       ],
-      "last_reviewed": "2026-08-21",
-      "measurement_keyword": "Gaurav Kapoor",
+      "last_reviewed": "2027-01-02",
+      "measurement_keyword": "Gaurav Kapoor comedian",
       "merged_into": null,
       "name": "Gaurav Kapoor",
       "niche_tags": [
@@ -13741,10 +13749,20 @@
       "regions": [
         "India"
       ],
-      "research_state": "directory_candidate",
+      "research_history": [
+        {
+          "manifest_id": "booking-research-2027-01-02-monthly-rotation-1",
+          "previous_keyword": "Gaurav Kapoor",
+          "previous_status": "candidate",
+          "reviewed_at": "2027-01-02"
+        }
+      ],
+      "research_state": "public_identity_review",
+      "search_quality_keyword": "Gaurav Kapoor comedian",
+      "search_quality_state": "qualified",
       "slug": "gaurav-kapoor",
       "source": "researched_directory_candidate",
-      "status": "candidate",
+      "status": "verified",
       "subcategory": "comedy",
       "verified_at": null
     },
@@ -14698,22 +14716,30 @@
     },
     "gurleen-pannu": {
       "aliases": [],
-      "contamination_note": null,
-      "contamination_status": "unchecked",
+      "contamination_note": "The artist's full name identifies the performer in the reviewed sources. Keyword Planner measures search interest.",
+      "contamination_status": "reviewed",
       "curated": true,
       "entity_type": "artist",
       "first_seen": "2026-08-21",
       "identity_evidence": {
-        "kind": "directory_or_festival_candidate",
-        "note": "Canonical live-arts candidate from a category-level official festival/directory source. Not an individual identity verification.",
-        "reviewed_at": "2026-08-21",
-        "url": "https://nh7.in/"
+        "kind": "booking_research",
+        "note": "Gurleen Pannu is named in the post-event account.",
+        "reviewed_at": "2027-01-02",
+        "url": "https://www.freepressjournal.in/lifestyle/my-inspiration-is-kevin-hart-says-stand-up-comedian-gurleen-pannu-during-mumbais-hahakaar-comedy-fest-fpj-exclusive"
       },
-      "keyword_review_state": "pending",
+      "identity_evidence_history": [
+        {
+          "kind": "directory_or_festival_candidate",
+          "note": "Canonical live-arts candidate from a category-level official festival/directory source. Not an individual identity verification.",
+          "reviewed_at": "2026-08-21",
+          "url": "https://nh7.in/"
+        }
+      ],
+      "keyword_review_state": "approved",
       "languages": [
         "Various"
       ],
-      "last_reviewed": "2026-08-21",
+      "last_reviewed": "2027-01-02",
       "measurement_keyword": "Gurleen Pannu",
       "merged_into": null,
       "name": "Gurleen Pannu",
@@ -14724,10 +14750,20 @@
       "regions": [
         "India"
       ],
-      "research_state": "directory_candidate",
+      "research_history": [
+        {
+          "manifest_id": "booking-research-2027-01-02-monthly-rotation-1",
+          "previous_keyword": "Gurleen Pannu",
+          "previous_status": "candidate",
+          "reviewed_at": "2027-01-02"
+        }
+      ],
+      "research_state": "public_identity_review",
+      "search_quality_keyword": "Gurleen Pannu",
+      "search_quality_state": "clean",
       "slug": "gurleen-pannu",
       "source": "researched_directory_candidate",
-      "status": "candidate",
+      "status": "verified",
       "subcategory": "comedy",
       "verified_at": null
     },
@@ -14980,22 +15016,30 @@
     },
     "hargun-kaur": {
       "aliases": [],
-      "contamination_note": null,
-      "contamination_status": "unchecked",
+      "contamination_note": "The artist's full name identifies the performer in the reviewed sources. Keyword Planner measures search interest.",
+      "contamination_status": "reviewed",
       "curated": true,
       "entity_type": "artist",
       "first_seen": "2026-08-21",
       "identity_evidence": {
-        "kind": "directory_or_festival_candidate",
-        "note": "Canonical live-arts candidate from a category-level official festival/directory source. Not an individual identity verification.",
-        "reviewed_at": "2026-08-21",
-        "url": "https://utsav.gov.in/public/view-event/muzaffar-alis-jahan-e-khusrau-2"
+        "kind": "booking_research",
+        "note": "Hargun Kaur is named in the post-event account.",
+        "reviewed_at": "2027-01-02",
+        "url": "https://www.hargunkaur.com/my-journey"
       },
-      "keyword_review_state": "pending",
+      "identity_evidence_history": [
+        {
+          "kind": "directory_or_festival_candidate",
+          "note": "Canonical live-arts candidate from a category-level official festival/directory source. Not an individual identity verification.",
+          "reviewed_at": "2026-08-21",
+          "url": "https://utsav.gov.in/public/view-event/muzaffar-alis-jahan-e-khusrau-2"
+        }
+      ],
+      "keyword_review_state": "approved",
       "languages": [
         "Various"
       ],
-      "last_reviewed": "2026-08-21",
+      "last_reviewed": "2027-01-02",
       "measurement_keyword": "Hargun Kaur",
       "merged_into": null,
       "name": "Hargun Kaur",
@@ -15006,10 +15050,20 @@
       "regions": [
         "India"
       ],
-      "research_state": "directory_candidate",
+      "research_history": [
+        {
+          "manifest_id": "booking-research-2027-01-02-monthly-rotation-1",
+          "previous_keyword": "Hargun Kaur",
+          "previous_status": "candidate",
+          "reviewed_at": "2027-01-02"
+        }
+      ],
+      "research_state": "public_identity_review",
+      "search_quality_keyword": "Hargun Kaur",
+      "search_quality_state": "clean",
       "slug": "hargun-kaur",
       "source": "researched_directory_candidate",
-      "status": "candidate",
+      "status": "verified",
       "subcategory": "sufi ghazal",
       "verified_at": null
     },
@@ -26609,14 +26663,23 @@
       "niche_tags": [
         "indian_classical"
       ],
+      "operator_prior_status": "candidate",
       "primary_genre": "indian_classical",
       "regions": [
         "India"
       ],
+      "research_history": [
+        {
+          "manifest_id": "booking-research-2027-01-02-monthly-rotation-1",
+          "previous_keyword": "Pandit Jasraj",
+          "previous_status": "candidate",
+          "reviewed_at": "2027-01-02"
+        }
+      ],
       "research_state": "directory_candidate",
       "slug": "pandit-jasraj",
       "source": "researched_directory_candidate",
-      "status": "candidate",
+      "status": "inactive",
       "subcategory": "indian classical",
       "verified_at": null
     },
@@ -30224,20 +30287,28 @@
     },
     "raman-negi": {
       "aliases": [],
-      "contamination_note": "Ticketing identity and generic-name risk require review.",
-      "contamination_status": "unchecked",
+      "contamination_note": "The artist's full name identifies the performer in the reviewed sources. Keyword Planner measures search interest.",
+      "contamination_status": "reviewed",
       "curated": true,
       "entity_type": "person",
       "first_seen": "2026-09-08",
       "identity_evidence": {
-        "kind": "ticketing_directory_candidate",
-        "note": "Named in BookMyShow Live evidence for Bandland 2024. Added from the 2026-09-08 India ticketing directory as a review candidate; the source does not prove ticket sales or North American demand.",
-        "reviewed_at": "2026-09-08",
-        "url": "https://in.bmscdn.com/static/2024/11/bandland-2024-icons.pdf"
+        "kind": "booking_research",
+        "note": "Raman Negi is named in the post-event account.",
+        "reviewed_at": "2027-01-02",
+        "url": "https://www.mid-day.com/lifestyle/culture/photo/in-photos-lollapalooza-india-2025-ends-with-green-day-louis-tomlinson-aurora-stealing-the-show-104434/3"
       },
-      "keyword_review_state": "pending",
+      "identity_evidence_history": [
+        {
+          "kind": "ticketing_directory_candidate",
+          "note": "Named in BookMyShow Live evidence for Bandland 2024. Added from the 2026-09-08 India ticketing directory as a review candidate; the source does not prove ticket sales or North American demand.",
+          "reviewed_at": "2026-09-08",
+          "url": "https://in.bmscdn.com/static/2024/11/bandland-2024-icons.pdf"
+        }
+      ],
+      "keyword_review_state": "approved",
       "keyword_variants": [],
-      "last_reviewed": "2026-09-08",
+      "last_reviewed": "2027-01-02",
       "measurement_keyword": "Raman Negi",
       "merged_into": null,
       "name": "Raman Negi",
@@ -30245,13 +30316,21 @@
         "independent_music"
       ],
       "primary_genre": "independent_music",
-      "research_state": "directory_candidate",
-      "search_quality_keyword": null,
+      "research_history": [
+        {
+          "manifest_id": "booking-research-2027-01-02-monthly-rotation-1",
+          "previous_keyword": "Raman Negi",
+          "previous_status": "candidate",
+          "reviewed_at": "2027-01-02"
+        }
+      ],
+      "research_state": "public_identity_review",
+      "search_quality_keyword": "Raman Negi",
       "search_quality_note": "Search query quality has not been reviewed.",
-      "search_quality_state": "unchecked",
+      "search_quality_state": "clean",
       "slug": "raman-negi",
       "source": "ticketing_directory_2026-09-08",
-      "status": "candidate",
+      "status": "verified",
       "verified_at": null
     },
     "rameshbhai-oza": {
@@ -30684,23 +30763,31 @@
     },
     "ravi-gupta": {
       "aliases": [],
-      "contamination_note": null,
-      "contamination_status": "unchecked",
+      "contamination_note": "The full name is shared with unrelated public figures. The comedian qualifier requires fresh measurements.",
+      "contamination_status": "reviewed",
       "curated": true,
       "entity_type": "artist",
       "first_seen": "2026-08-21",
       "identity_evidence": {
-        "kind": "directory_or_festival_candidate",
-        "note": "Canonical live-arts candidate from a category-level official festival/directory source. Not an individual identity verification.",
-        "reviewed_at": "2026-08-21",
-        "url": "https://nh7.in/"
+        "kind": "booking_research",
+        "note": "The post-event reports identify Ravi Gupta giving a stand-up performance on the closing Sunday.",
+        "reviewed_at": "2027-01-02",
+        "url": "https://www.hindustantimes.com/cities/lucknow-news/lucknow-basks-in-agnee-s-glow-as-repertwahr-festival-ends-with-a-bang-101734980078350.html/"
       },
-      "keyword_review_state": "pending",
+      "identity_evidence_history": [
+        {
+          "kind": "directory_or_festival_candidate",
+          "note": "Canonical live-arts candidate from a category-level official festival/directory source. Not an individual identity verification.",
+          "reviewed_at": "2026-08-21",
+          "url": "https://nh7.in/"
+        }
+      ],
+      "keyword_review_state": "approved",
       "languages": [
         "Various"
       ],
-      "last_reviewed": "2026-08-21",
-      "measurement_keyword": "Ravi Gupta",
+      "last_reviewed": "2027-01-02",
+      "measurement_keyword": "Ravi Gupta comedian",
       "merged_into": null,
       "name": "Ravi Gupta",
       "niche_tags": [
@@ -30710,10 +30797,20 @@
       "regions": [
         "India"
       ],
-      "research_state": "directory_candidate",
+      "research_history": [
+        {
+          "manifest_id": "booking-research-2027-01-02-monthly-rotation-1",
+          "previous_keyword": "Ravi Gupta",
+          "previous_status": "candidate",
+          "reviewed_at": "2027-01-02"
+        }
+      ],
+      "research_state": "public_identity_review",
+      "search_quality_keyword": "Ravi Gupta comedian",
+      "search_quality_state": "qualified",
       "slug": "ravi-gupta",
       "source": "researched_directory_candidate",
-      "status": "candidate",
+      "status": "verified",
       "subcategory": "comedy",
       "verified_at": null
     },
@@ -30972,6 +31069,44 @@
       "source": "legacy_watchlist_migration",
       "status": "inactive",
       "verified_at": null
+    },
+    "reble": {
+      "aliases": [],
+      "contamination_note": "The rapper qualifier narrows a short stage name that can overlap with other spellings. Wait for query-specific measurements.",
+      "contamination_status": "reviewed",
+      "curated": true,
+      "entity_type": "artist",
+      "first_seen": "2027-01-02",
+      "identity_evidence": {
+        "kind": "booking_research",
+        "note": "The artist interview identifies Meghalaya rapper Daiaphi Lamare as Reble. The firsthand Delhi account names her performed set.",
+        "reviewed_at": "2027-01-02",
+        "url": "https://www.youtube.com/watch?v=oUDvLcLAD5g"
+      },
+      "keyword_review_state": "approved",
+      "last_reviewed": "2027-01-02",
+      "measurement_keyword": "Reble rapper",
+      "merged_into": null,
+      "name": "Reble",
+      "niche_tags": [
+        "hip_hop_rap"
+      ],
+      "primary_genre": "hip_hop_rap",
+      "research_history": [
+        {
+          "manifest_id": "booking-research-2027-01-02-monthly-rotation-1",
+          "previous_keyword": null,
+          "previous_status": null,
+          "reviewed_at": "2027-01-02"
+        }
+      ],
+      "research_state": "public_identity_review",
+      "search_quality_keyword": "Reble rapper",
+      "search_quality_state": "qualified",
+      "slug": "reble",
+      "source": "monthly_booking_research",
+      "status": "verified",
+      "verified_at": "2027-01-02"
     },
     "rekha-bhardwaj": {
       "aliases": [],
@@ -35013,22 +35148,30 @@
     },
     "shreeja-chaturvedi": {
       "aliases": [],
-      "contamination_note": null,
-      "contamination_status": "unchecked",
+      "contamination_note": "The artist's full name identifies the performer in the reviewed sources. Keyword Planner measures search interest.",
+      "contamination_status": "reviewed",
       "curated": true,
       "entity_type": "artist",
       "first_seen": "2026-08-21",
       "identity_evidence": {
-        "kind": "directory_or_festival_candidate",
-        "note": "Canonical live-arts candidate from a category-level official festival/directory source. Not an individual identity verification.",
-        "reviewed_at": "2026-08-21",
-        "url": "https://nh7.in/"
+        "kind": "booking_research",
+        "note": "Shreeja Chaturvedi is named in the post-event account.",
+        "reviewed_at": "2027-01-02",
+        "url": "https://nodwingaming.com/news/over-20000-fans-turn-up-for-iconiq-white-nh7-weekender-2026-as-all-indian-lineup-delivers-a-roaring-festival-weekend/"
       },
-      "keyword_review_state": "pending",
+      "identity_evidence_history": [
+        {
+          "kind": "directory_or_festival_candidate",
+          "note": "Canonical live-arts candidate from a category-level official festival/directory source. Not an individual identity verification.",
+          "reviewed_at": "2026-08-21",
+          "url": "https://nh7.in/"
+        }
+      ],
+      "keyword_review_state": "approved",
       "languages": [
         "Various"
       ],
-      "last_reviewed": "2026-08-21",
+      "last_reviewed": "2027-01-02",
       "measurement_keyword": "Shreeja Chaturvedi",
       "merged_into": null,
       "name": "Shreeja Chaturvedi",
@@ -35039,10 +35182,20 @@
       "regions": [
         "India"
       ],
-      "research_state": "directory_candidate",
+      "research_history": [
+        {
+          "manifest_id": "booking-research-2027-01-02-monthly-rotation-1",
+          "previous_keyword": "Shreeja Chaturvedi",
+          "previous_status": "candidate",
+          "reviewed_at": "2027-01-02"
+        }
+      ],
+      "research_state": "public_identity_review",
+      "search_quality_keyword": "Shreeja Chaturvedi",
+      "search_quality_state": "clean",
       "slug": "shreeja-chaturvedi",
       "source": "researched_directory_candidate",
-      "status": "candidate",
+      "status": "verified",
       "subcategory": "comedy",
       "verified_at": null
     },
@@ -43685,22 +43838,30 @@
     },
     "wazir-patar": {
       "aliases": [],
-      "contamination_note": null,
-      "contamination_status": "unchecked",
+      "contamination_note": "The artist's full name identifies the performer in the reviewed sources. Keyword Planner measures search interest.",
+      "contamination_status": "reviewed",
       "curated": true,
       "entity_type": "artist",
       "first_seen": "2026-08-21",
       "identity_evidence": {
-        "kind": "directory_or_festival_candidate",
-        "note": "Canonical live-arts candidate from a category-level official festival/directory source. Not an individual identity verification.",
-        "reviewed_at": "2026-08-21",
-        "url": "https://eemaindia.com/pdf/final-eema-artiste-deck-july-2025.pdf"
+        "kind": "booking_research",
+        "note": "Wazir Patar is named in the post-event account.",
+        "reviewed_at": "2027-01-02",
+        "url": "https://www.freepressjournal.in/amp/lifestyle/justice-for-sidhu-moose-wala-wazir-patar-and-raja-kumari-remember-late-punjabi-singer-at-rolling-loud-india"
       },
-      "keyword_review_state": "pending",
+      "identity_evidence_history": [
+        {
+          "kind": "directory_or_festival_candidate",
+          "note": "Canonical live-arts candidate from a category-level official festival/directory source. Not an individual identity verification.",
+          "reviewed_at": "2026-08-21",
+          "url": "https://eemaindia.com/pdf/final-eema-artiste-deck-july-2025.pdf"
+        }
+      ],
+      "keyword_review_state": "approved",
       "languages": [
         "Various"
       ],
-      "last_reviewed": "2026-08-21",
+      "last_reviewed": "2027-01-02",
       "measurement_keyword": "Wazir Patar",
       "merged_into": null,
       "name": "Wazir Patar",
@@ -43712,10 +43873,20 @@
         "Punjab",
         "India"
       ],
-      "research_state": "directory_candidate",
+      "research_history": [
+        {
+          "manifest_id": "booking-research-2027-01-02-monthly-rotation-1",
+          "previous_keyword": "Wazir Patar",
+          "previous_status": "candidate",
+          "reviewed_at": "2027-01-02"
+        }
+      ],
+      "research_state": "public_identity_review",
+      "search_quality_keyword": "Wazir Patar",
+      "search_quality_state": "clean",
       "slug": "wazir-patar",
       "source": "researched_directory_candidate",
-      "status": "candidate",
+      "status": "verified",
       "subcategory": "punjabi music",
       "verified_at": null
     },
@@ -43857,34 +44028,50 @@
     },
     "wild-wild-women": {
       "aliases": [],
-      "contamination_note": "Ticketing identity and generic-name risk require review.",
-      "contamination_status": "unchecked",
+      "contamination_note": "The unqualified phrase can be used outside the artist context. The hip-hop qualifier targets this collective and needs fresh measurement.",
+      "contamination_status": "reviewed",
       "curated": true,
       "entity_type": "band",
       "first_seen": "2026-09-08",
       "identity_evidence": {
-        "kind": "ticketing_directory_candidate",
-        "note": "Named in BookMyShow evidence for Ocha Music Festival 2025 — Day 1. Added from the 2026-09-08 India ticketing directory as a review candidate; the source does not prove ticket sales or North American demand.",
-        "reviewed_at": "2026-09-08",
-        "url": "https://in.bookmyshow.com/events/ocha-music-festival-volume-iii-2025/ET00468649"
+        "kind": "booking_research",
+        "note": "Wild Wild Women is named in the post-event account.",
+        "reviewed_at": "2027-01-02",
+        "url": "https://indianexpress.com/article/news-today/breaking-the-beat-and-the-bias-wild-wild-women-indias-first-all-women-hip-hop-rap-10306311/lite/"
       },
-      "keyword_review_state": "pending",
+      "identity_evidence_history": [
+        {
+          "kind": "ticketing_directory_candidate",
+          "note": "Named in BookMyShow evidence for Ocha Music Festival 2025 — Day 1. Added from the 2026-09-08 India ticketing directory as a review candidate; the source does not prove ticket sales or North American demand.",
+          "reviewed_at": "2026-09-08",
+          "url": "https://in.bookmyshow.com/events/ocha-music-festival-volume-iii-2025/ET00468649"
+        }
+      ],
+      "keyword_review_state": "approved",
       "keyword_variants": [],
-      "last_reviewed": "2026-09-08",
-      "measurement_keyword": "Wild Wild Women",
+      "last_reviewed": "2027-01-02",
+      "measurement_keyword": "Wild Wild Women hip hop",
       "merged_into": null,
       "name": "Wild Wild Women",
       "niche_tags": [
         "hip_hop_rap"
       ],
       "primary_genre": "hip_hop_rap",
-      "research_state": "directory_candidate",
-      "search_quality_keyword": null,
+      "research_history": [
+        {
+          "manifest_id": "booking-research-2027-01-02-monthly-rotation-1",
+          "previous_keyword": "Wild Wild Women",
+          "previous_status": "candidate",
+          "reviewed_at": "2027-01-02"
+        }
+      ],
+      "research_state": "public_identity_review",
+      "search_quality_keyword": "Wild Wild Women hip hop",
       "search_quality_note": "Search query quality has not been reviewed.",
-      "search_quality_state": "unchecked",
+      "search_quality_state": "qualified",
       "slug": "wild-wild-women",
       "source": "ticketing_directory_2026-09-08",
-      "status": "candidate",
+      "status": "verified",
       "verified_at": null
     },
     "yahya-bootwala": {
@@ -44624,5 +44811,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02T15:36:21+05:30"
+  "updated_at": "2027-01-02T15:37:27+05:30"
 }

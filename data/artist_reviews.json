@@ -773,6 +773,50 @@
         }
       ]
     },
+    "gaurav-kapoor": {
+      "events": [
+        {
+          "city": "Lucknow",
+          "country": "India",
+          "date": "2024-12-20",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "Repertwahr Festival at Janeshwar Mishra Park",
+          "role": "festival",
+          "url": "https://www.hindustantimes.com/cities/repertwahr-day2-magic-of-shabd-rang-and-mahol-at-the-fest-101734861534689-amp.html"
+        }
+      ],
+      "identity_confirmed": true,
+      "identity_note": "Gaurav Kapoor is named in the post-event account.",
+      "life_status": "unknown",
+      "note": "A completed festival comedy slot establishes live activity. Solo draw remains unverified.",
+      "reviewed_at": "2027-01-02",
+      "search_keyword": "Gaurav Kapoor comedian",
+      "search_note": "The near-identical name Gaurav Kapur belongs to a cricket presenter. The comedian qualifier requires fresh measurements.",
+      "search_quality": "qualified",
+      "sources": [
+        {
+          "publisher": "Hindustan Times",
+          "title": "Repertwahr second-day performance recap",
+          "url": "https://www.hindustantimes.com/cities/repertwahr-day2-magic-of-shabd-rang-and-mahol-at-the-fest-101734861534689-amp.html"
+        },
+        {
+          "publisher": "PTI / The Week",
+          "title": "Festival programme expressly dates Kapoor’s stand-up to 20 December",
+          "url": "https://www.theweek.in/wire-updates/entertainment/2024/12/18/lst7-up-lucknow-fest.html"
+        },
+        {
+          "publisher": "BookMyShow",
+          "title": "Stand-up comedian Gaurav Kapoor profile",
+          "url": "https://in.bookmyshow.com/person/gaurav-kapoor/720"
+        },
+        {
+          "publisher": "Oaktree Sports",
+          "title": "Gaurav Kapur hosting Breakfast with Champions",
+          "url": "https://www.youtube.com/watch?v=lu0-4dGhRNE"
+        }
+      ]
+    },
     "gminxr": {
       "events": [
         {
@@ -802,6 +846,40 @@
         }
       ]
     },
+    "gurleen-pannu": {
+      "events": [
+        {
+          "city": "Mumbai",
+          "country": "India",
+          "date": "2026-12-12",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "Hahakaar FilterCopy Comedy Festival at Mukesh Mills, Colaba",
+          "role": "festival",
+          "url": "https://www.freepressjournal.in/lifestyle/my-inspiration-is-kevin-hart-says-stand-up-comedian-gurleen-pannu-during-mumbais-hahakaar-comedy-fest-fpj-exclusive"
+        }
+      ],
+      "identity_confirmed": true,
+      "identity_note": "Gurleen Pannu is named in the post-event account.",
+      "life_status": "unknown",
+      "note": "The report names Pannu in a completed December 12 set on a shared festival bill. Solo paid draw remains unverified.",
+      "reviewed_at": "2027-01-02",
+      "search_keyword": "Gurleen Pannu",
+      "search_note": "The artist's full name identifies the performer in the reviewed sources. Keyword Planner measures search interest.",
+      "search_quality": "clean",
+      "sources": [
+        {
+          "publisher": "The Free Press Journal",
+          "title": "Gurleen Pannu’s 12 December performance and interview",
+          "url": "https://www.freepressjournal.in/lifestyle/my-inspiration-is-kevin-hart-says-stand-up-comedian-gurleen-pannu-during-mumbais-hahakaar-comedy-fest-fpj-exclusive"
+        },
+        {
+          "publisher": "District",
+          "title": "Hahakaar venue and programme",
+          "url": "https://www.district.in/events/hahakaar-a-filtercopy-comedy-festival-2026-buy-tickets"
+        }
+      ]
+    },
     "hanumankind": {
       "events": [
         {
@@ -828,6 +906,60 @@
           "publisher": "Mirchi",
           "title": "Hanumankind Goa return performance",
           "url": "https://mirchi.in/stories/music/hanumankind-is-back-rapper-performs-in-goa-after-knee-surgery/153195406"
+        }
+      ]
+    },
+    "hargun-kaur": {
+      "events": [
+        {
+          "city": "Mumbai",
+          "country": "India",
+          "date": "2025-08-01",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "Punjabi Mehfil at the Royal Opera House",
+          "role": "headline",
+          "url": "https://www.hargunkaur.com/my-journey"
+        },
+        {
+          "city": "Pune",
+          "country": "India",
+          "date": "2026-03-14",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "NH7 Weekender at Mahalakshmi Lawns",
+          "role": "festival",
+          "url": "https://nodwingaming.com/news/over-20000-fans-turn-up-for-iconiq-white-nh7-weekender-2026-as-all-indian-lineup-delivers-a-roaring-festival-weekend/"
+        }
+      ],
+      "identity_confirmed": true,
+      "identity_note": "Hargun Kaur is named in the post-event account.",
+      "life_status": "unknown",
+      "note": "Her performance history and the promoter date establish a headline Mumbai show. NH7 confirms a festival appearance in Pune. Venue and repeat-city programming are useful touring evidence.",
+      "reviewed_at": "2027-01-02",
+      "search_keyword": "Hargun Kaur",
+      "search_note": "The artist's full name identifies the performer in the reviewed sources. Keyword Planner measures search interest.",
+      "search_quality": "clean",
+      "sources": [
+        {
+          "publisher": "Hargun Kaur",
+          "title": "Artist’s performance history and completed Legacy Tour dates",
+          "url": "https://www.hargunkaur.com/my-journey"
+        },
+        {
+          "publisher": "Once Upon India",
+          "title": "Promoter’s Royal Opera House date",
+          "url": "https://www.onceuponindia.com/events/punjabi-mehfil-mumbai"
+        },
+        {
+          "publisher": "NODWIN Gaming",
+          "title": "NH7 Weekender post-event recap and named performers",
+          "url": "https://nodwingaming.com/news/over-20000-fans-turn-up-for-iconiq-white-nh7-weekender-2026-as-all-indian-lineup-delivers-a-roaring-festival-weekend/"
+        },
+        {
+          "publisher": "Unstumbled",
+          "title": "NH7 Weekender schedule by date",
+          "url": "https://theunstumbled.com/nh7-weekender-2026-pune-when-and-where-is-the-festival-happening-dates-venue-and-timings/"
         }
       ]
     },
@@ -1206,6 +1338,28 @@
         }
       ]
     },
+    "pandit-jasraj": {
+      "events": [],
+      "excluded_reason": "Pandit Jasraj was the Mewati gharana classical vocalist. Akashvani records his death on 17 August 2020.",
+      "identity_confirmed": true,
+      "identity_note": "Pandit Jasraj was the Mewati gharana classical vocalist. Akashvani records his death on 17 August 2020.",
+      "life_status": "deceased",
+      "note": "Pandit Jasraj was the Mewati gharana classical vocalist. Akashvani records his death on 17 August 2020.",
+      "reviewed_at": "2027-01-02",
+      "search_quality": "unchecked",
+      "sources": [
+        {
+          "publisher": "Akashvani News",
+          "title": "Pandit Jasraj life dates and Mewati gharana identity",
+          "url": "https://newsonair.gov.in/bulletins-detail/parikrama-470/"
+        },
+        {
+          "publisher": "Press Information Bureau",
+          "title": "17 August 2020 official condolence",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1646497&lang=2&reg=48"
+        }
+      ]
+    },
     "panjabi-mc": {
       "events": [
         {
@@ -1573,6 +1727,45 @@
         }
       ]
     },
+    "raman-negi": {
+      "events": [
+        {
+          "city": "Mumbai",
+          "country": "India",
+          "date": "2025-03-09",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "Lollapalooza India Day 2 at Mahalaxmi Racecourse",
+          "role": "festival",
+          "url": "https://www.mid-day.com/lifestyle/culture/photo/in-photos-lollapalooza-india-2025-ends-with-green-day-louis-tomlinson-aurora-stealing-the-show-104434/3"
+        }
+      ],
+      "identity_confirmed": true,
+      "identity_note": "Raman Negi is named in the post-event account.",
+      "life_status": "unknown",
+      "note": "A documented festival slot supports live activity. Paid solo draw remains unverified.",
+      "reviewed_at": "2027-01-02",
+      "search_keyword": "Raman Negi",
+      "search_note": "The artist's full name identifies the performer in the reviewed sources. Keyword Planner measures search interest.",
+      "search_quality": "clean",
+      "sources": [
+        {
+          "publisher": "Mid-day",
+          "title": "Lollapalooza post-event performance photo coverage",
+          "url": "https://www.mid-day.com/lifestyle/culture/photo/in-photos-lollapalooza-india-2025-ends-with-green-day-louis-tomlinson-aurora-stealing-the-show-104434/3"
+        },
+        {
+          "publisher": "The Hollywood Reporter India",
+          "title": "Lollapalooza Day 2 post-event recap",
+          "url": "https://www.hollywoodreporterindia.com/features/insight/lollapalooza-india-day-2-green-days-billie-joe-armstrong-gifts-guitar-to-fan-on-stage-louis-tomlinson-aurora-make-grand-indian-debut"
+        },
+        {
+          "publisher": "Onmanorama",
+          "title": "9 March Day 2 billing and venue",
+          "url": "https://www.onmanorama.com/entertainment/music/2025/03/09/lollapalooza-india-mumbai-performances-by-indian-global-artists.html"
+        }
+      ]
+    },
     "rashid-khan": {
       "events": [],
       "excluded_reason": "Confirmed deceased classical musician; not a current bookable artist.",
@@ -1586,6 +1779,84 @@
           "publisher": "Government of India",
           "title": "Government condolence notice identifying the musician",
           "url": "https://www.pmindia.gov.in/en/news_updates/pm-condoles-the-demise-of-ustad-rashid-khan/"
+        }
+      ]
+    },
+    "ravi-gupta": {
+      "events": [
+        {
+          "city": "Lucknow",
+          "country": "India",
+          "date": "2024-12-22",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "Repertwahr Festival finale at Janeshwar Mishra Park",
+          "role": "festival",
+          "url": "https://www.hindustantimes.com/cities/lucknow-news/lucknow-basks-in-agnee-s-glow-as-repertwahr-festival-ends-with-a-bang-101734980078350.html/"
+        }
+      ],
+      "identity_confirmed": true,
+      "identity_note": "The post-event reports identify Ravi Gupta giving a stand-up performance on the closing Sunday.",
+      "life_status": "unknown",
+      "note": "A completed stand-up festival performance establishes eligibility. Paid solo draw remains unverified.",
+      "reviewed_at": "2027-01-02",
+      "search_keyword": "Ravi Gupta comedian",
+      "search_note": "The full name is shared with unrelated public figures. The comedian qualifier requires fresh measurements.",
+      "search_quality": "qualified",
+      "sources": [
+        {
+          "publisher": "Hindustan Times",
+          "title": "Repertwahr finale and Ravi Gupta comedy set",
+          "url": "https://www.hindustantimes.com/cities/lucknow-news/lucknow-basks-in-agnee-s-glow-as-repertwahr-festival-ends-with-a-bang-101734980078350.html/"
+        },
+        {
+          "publisher": "Amar Ujala",
+          "title": "Sunday festival finale and completed comedy performance",
+          "url": "https://www.amarujala.com/lucknow/agni-brought-warmth-of-applause-in-the-cold-evening-lucknow-news-c-13-1-lko1020-1005477-2024-12-23"
+        },
+        {
+          "publisher": "University of Cambridge",
+          "title": "University profile of a different Ravi Gupta",
+          "url": "https://www.csap.cam.ac.uk/network/ravi-gupta/"
+        }
+      ]
+    },
+    "reble": {
+      "events": [
+        {
+          "city": "New Delhi",
+          "country": "India",
+          "date": "2026-02-22",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "North East Music Festival – Sound Without Conflict at Jawaharlal Nehru Stadium",
+          "role": "festival",
+          "url": "https://www.youtube.com/watch?v=oUDvLcLAD5g"
+        }
+      ],
+      "identity_confirmed": true,
+      "identity_note": "The artist interview identifies Meghalaya rapper Daiaphi Lamare as Reble. The firsthand Delhi account names her performed set.",
+      "life_status": "unknown",
+      "note": "A completed festival set and later mainstream soundtrack and EP coverage warrant research. Paid solo draw remains unverified.",
+      "reviewed_at": "2027-01-02",
+      "search_keyword": "Reble rapper",
+      "search_note": "The rapper qualifier narrows a short stage name that can overlap with other spellings. Wait for query-specific measurements.",
+      "search_quality": "qualified",
+      "sources": [
+        {
+          "publisher": "Rahul Gandhi",
+          "title": "Firsthand North East Music Festival recap naming Reble’s set",
+          "url": "https://www.youtube.com/watch?v=oUDvLcLAD5g"
+        },
+        {
+          "publisher": "EVENTFAQS India",
+          "title": "North East Music Festival completed on 22 February 2026",
+          "url": "https://in.eventfaqs.com/2026/02/24/irctc-highlights-successful-hosting-of-north-east-music-festival-in-new-delhi/"
+        },
+        {
+          "publisher": "Rolling Stone India",
+          "title": "Reble interview and Daiaphi Lamare artist identity",
+          "url": "https://rollingstoneindia.com/reble-interview-25-in-26-ep-new-music/amp/"
         }
       ]
     },
@@ -1757,6 +2028,45 @@
           "publisher": "India Today",
           "title": "AP Dhillon performs in Delhi",
           "url": "https://www.indiatoday.in/amp/entertainment/music/story/honey-singh-jazzy-b-make-special-appearance-at-ap-dhillons-delhi-concert-2650077-2024-12-15"
+        }
+      ]
+    },
+    "shreeja-chaturvedi": {
+      "events": [
+        {
+          "city": "Pune",
+          "country": "India",
+          "date": "2026-03-15",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "NH7 Weekender at Mahalakshmi Lawns",
+          "role": "festival",
+          "url": "https://nodwingaming.com/news/over-20000-fans-turn-up-for-iconiq-white-nh7-weekender-2026-as-all-indian-lineup-delivers-a-roaring-festival-weekend/"
+        }
+      ],
+      "identity_confirmed": true,
+      "identity_note": "Shreeja Chaturvedi is named in the post-event account.",
+      "life_status": "unknown",
+      "note": "The promoter names her as a performed comedy act. The day-by-day programme places her on 15 March. Solo draw remains unverified.",
+      "reviewed_at": "2027-01-02",
+      "search_keyword": "Shreeja Chaturvedi",
+      "search_note": "The artist's full name identifies the performer in the reviewed sources. Keyword Planner measures search interest.",
+      "search_quality": "clean",
+      "sources": [
+        {
+          "publisher": "NODWIN Gaming",
+          "title": "NH7 Weekender post-event recap and named performers",
+          "url": "https://nodwingaming.com/news/over-20000-fans-turn-up-for-iconiq-white-nh7-weekender-2026-as-all-indian-lineup-delivers-a-roaring-festival-weekend/"
+        },
+        {
+          "publisher": "Unstumbled",
+          "title": "NH7 Weekender schedule by date",
+          "url": "https://theunstumbled.com/nh7-weekender-2026-pune-when-and-where-is-the-festival-happening-dates-venue-and-timings/"
+        },
+        {
+          "publisher": "BookMyShow",
+          "title": "Shreeja Chaturvedi comedy profile",
+          "url": "https://in.bookmyshow.com/person/shreeja-chaturvedi/1087338"
         }
       ]
     },
@@ -2198,6 +2508,109 @@
         }
       ]
     },
+    "wazir-patar": {
+      "events": [
+        {
+          "city": "Gurugram",
+          "country": "India",
+          "date": "2026-12-05",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "Fred again.. India tour opener at Leisure Valley Ground",
+          "role": "guest",
+          "url": "https://www.thisisgtk.com/news/fred-again-opens-india-tour-at-gurugrams-leisure-valley-ground"
+        },
+        {
+          "city": "Navi Mumbai",
+          "country": "India",
+          "date": "2026-12-13",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "Rolling Loud India Day 2 at Loud Park, Kharghar",
+          "role": "festival",
+          "url": "https://www.freepressjournal.in/amp/lifestyle/justice-for-sidhu-moose-wala-wazir-patar-and-raja-kumari-remember-late-punjabi-singer-at-rolling-loud-india"
+        }
+      ],
+      "identity_confirmed": true,
+      "identity_note": "Wazir Patar is named in the post-event account.",
+      "life_status": "unknown",
+      "note": "A guest appearance and festival performance in two markets show recent activity. Neither establishes paid headline draw.",
+      "reviewed_at": "2027-01-02",
+      "search_keyword": "Wazir Patar",
+      "search_note": "The artist's full name identifies the performer in the reviewed sources. Keyword Planner measures search interest.",
+      "search_quality": "clean",
+      "sources": [
+        {
+          "publisher": "The Free Press Journal",
+          "title": "Wazir Patar and Raja Kumari’s performed Rolling Loud tribute",
+          "url": "https://www.freepressjournal.in/amp/lifestyle/justice-for-sidhu-moose-wala-wazir-patar-and-raja-kumari-remember-late-punjabi-singer-at-rolling-loud-india"
+        },
+        {
+          "publisher": "GTK",
+          "title": "Fred again.. concert recap naming Wazir Patar’s guest appearance",
+          "url": "https://www.thisisgtk.com/news/fred-again-opens-india-tour-at-gurugrams-leisure-valley-ground"
+        },
+        {
+          "publisher": "Billboard India",
+          "title": "Rolling Loud India post-event highlights",
+          "url": "https://billboardind.com/rolling-loud-india-2026/"
+        }
+      ]
+    },
+    "wild-wild-women": {
+      "events": [
+        {
+          "city": "New Delhi",
+          "country": "India",
+          "date": "2025-10-09",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "KNMA Music Festival at Sunder Nursery",
+          "role": "festival",
+          "url": "https://indianexpress.com/article/news-today/breaking-the-beat-and-the-bias-wild-wild-women-indias-first-all-women-hip-hop-rap-10306311/lite/"
+        },
+        {
+          "city": "Kochi",
+          "country": "India",
+          "date": "2025-12-06",
+          "date_precision": "day",
+          "evidence_kind": "performed",
+          "name": "OCHA × Spotify Rap 91 at The Ground, Chakolas Mill",
+          "role": "festival",
+          "url": "https://loudest.in/tags/festivals/ocha-wraps-successful-third-edition-draws-nearly-10000-fans-across-two-days-in-kerala-18990.html"
+        }
+      ],
+      "identity_confirmed": true,
+      "identity_note": "Wild Wild Women is named in the post-event account.",
+      "life_status": "unknown",
+      "note": "Completed festival sets in Delhi and Kochi show repeat multi-city programming. Paid solo draw remains unverified.",
+      "reviewed_at": "2027-01-02",
+      "search_keyword": "Wild Wild Women hip hop",
+      "search_note": "The unqualified phrase can be used outside the artist context. The hip-hop qualifier targets this collective and needs fresh measurement.",
+      "search_quality": "qualified",
+      "sources": [
+        {
+          "publisher": "The Indian Express",
+          "title": "Wild Wild Women interview and documented KNMA set",
+          "url": "https://indianexpress.com/article/news-today/breaking-the-beat-and-the-bias-wild-wild-women-indias-first-all-women-hip-hop-rap-10306311/lite/"
+        },
+        {
+          "publisher": "Loudest",
+          "title": "OCHA post-event recap names Wild Wild Women on Day 1",
+          "url": "https://loudest.in/tags/festivals/ocha-wraps-successful-third-edition-draws-nearly-10000-fans-across-two-days-in-kerala-18990.html"
+        },
+        {
+          "publisher": "Kiran Nadar Museum of Art",
+          "title": "KNMA festival programme",
+          "url": "https://www.knma.org/whats-on/performing-arts/knma-music-festival/"
+        },
+        {
+          "publisher": "MusiCulture",
+          "title": "OCHA Day 1 exact date and venue",
+          "url": "https://www.musiculture.in/raja-kumari-headlines-ocha-x-spotify-rap-91-stage-at-ocha-music-festival-2025-in-kochi/"
+        }
+      ]
+    },
     "yashraj-rapper": {
       "events": [
         {
@@ -2354,5 +2767,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-02"
+  "updated_at": "2027-01-02"
 }
